@@ -216,6 +216,18 @@ jobs:
             -e "ssh -F $HOME/.ssh/config" \
             "./$THEME_DIR/" "sg-deploy:$WP_ROOT/$THEME_DIR/"
 
+      - name: Sync catalogue into WordPress (WP-CLI)
+        if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
+        run: |
+          set -euo pipefail
+          sync="$WP_ROOT/$THEME_DIR/inc/catalog-sync.php"
+          if ssh -o BatchMode=yes sg-deploy "test -f '$sync'"; then
+            ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp eval-file '$sync'"
+            echo "OK - catalogue synced into the WordPress database"
+          else
+            echo "::warning::catalogue sync file not present on the server - skipped"
+          fi
+
       - name: Verify over SSH (repo hash vs server hash)
         if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
         run: |
@@ -421,6 +433,18 @@ jobs:
             --exclude=node_modules/ \
             -e "ssh -F $HOME/.ssh/config" \
             "./$THEME_DIR/" "sg-deploy:$WP_ROOT/$THEME_DIR/"
+
+      - name: Sync catalogue into WordPress (WP-CLI)
+        if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
+        run: |
+          set -euo pipefail
+          sync="$WP_ROOT/$THEME_DIR/inc/catalog-sync.php"
+          if ssh -o BatchMode=yes sg-deploy "test -f '$sync'"; then
+            ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp eval-file '$sync'"
+            echo "OK - catalogue synced into the WordPress database"
+          else
+            echo "::warning::catalogue sync file not present on the server - skipped"
+          fi
 
       - name: Verify over SSH (repo hash vs server hash)
         if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
