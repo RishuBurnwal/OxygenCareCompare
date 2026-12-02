@@ -1,7 +1,7 @@
 name: Deploy to server on code update
 
 # main       -> staging (DEPLOY_PATH)                      automatic on push
-# production -> anuranjanv19.sg-host.com (DEPLOY_PATH_PROD) automatic on push
+# production -> compareoxygenconcentrators.com (DEPLOY_PATH_PROD)  automatic on push
 #
 # Only wp-content/themes/compareoxygen is synced. WordPress core, plugins, uploads
 # and wp-config.php are never touched, and nothing is ever deleted unless git
@@ -85,7 +85,7 @@ jobs:
 
       - name: Guard - staging web root only
         env:
-          WP_ROOT_PROD: ${{ secrets.DEPLOY_PATH_PROD || '/home/customer/www/anuranjanv19.sg-host.com/public_html' }}
+          WP_ROOT_PROD: ${{ secrets.DEPLOY_PATH_PROD || '/home/customer/www/compareoxygenconcentrators.com/public_html' }}
         run: |
           set -euo pipefail
           p="${WP_ROOT%/}"
