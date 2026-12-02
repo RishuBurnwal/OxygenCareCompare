@@ -232,15 +232,35 @@ jobs:
         if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
         run: |
           set -euo pipefail
-          # SiteGround's dynamic cache sits in front of WordPress. A theme
-          # rsync plus a database sync leaves the cached HTML in place, so the
-          # site keeps rendering the previous templates until this flushes.
-          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp plugin list --status=active --field=name 2>/dev/null | tr '\n' ' ' | sed 's/^/active plugins: /'" || true
-          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && { wp sg purge 2>&1 || true; } && { wp cache flush 2>&1 || true; }" || true
-          if ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp eval 'if (function_exists(\"sg_cachepress_purge_cache\")) { sg_cachepress_purge_cache(); echo \"purged\n\"; }'"; then
-            echo "OK - SiteGround dynamic cache purge ran"
+          # SiteGround's dynamic cache sits in front of WordPress, so a theme
+          # rsync plus a database sync keeps serving the previous HTML. The
+          # purge goes through SiteGround's own Site Tools socket, which works
+          # without the SG Optimizer plugin being installed.
+          HOST="$(basename "$(dirname "$WP_ROOT")")"
+          read -r -d '' PHP <<'CODE' || true
+          <?php
+          $host = '__HOST__';
+          $sock = '/chroot/tmp/site-tools.sock';
+          if (!file_exists($sock)) { fwrite(STDERR, "site-tools socket missing\n"); exit(2); }
+          $fp = @stream_socket_client('unix://' . $sock, $errno, $errstr, 5);
+          if (!$fp) { fwrite(STDERR, "socket connect failed: $errstr\n"); exit(3); }
+          $req = [
+              'api' => 'domain-all',
+              'cmd' => 'update',
+              'params' => ['flush_cache' => '1', 'id' => $host, 'path' => '/(.*)'],
+              'settings' => ['json' => 1],
+          ];
+          fwrite($fp, json_encode($req) . "\n");
+          $res = fgets($fp, 32768);
+          fclose($fp);
+          echo trim((string) $res) . "\n";
+          CODE
+          PHP="${PHP//__HOST__/$HOST}"
+          if echo "$PHP" | ssh -o BatchMode=yes sg-deploy "php"; then
+            echo "OK - SiteGround dynamic cache purge requested for $HOST"
           else
-            echo "::warning::could not run sg_cachepress_purge_cache() - check the cache plugin"
+            echo "::warning::Site Tools socket purge failed for $HOST"
+            ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp cache flush 2>&1 || true" || true
           fi
 
       - name: Verify over SSH (repo hash vs server hash)
@@ -465,15 +485,35 @@ jobs:
         if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
         run: |
           set -euo pipefail
-          # SiteGround's dynamic cache sits in front of WordPress. A theme
-          # rsync plus a database sync leaves the cached HTML in place, so the
-          # site keeps rendering the previous templates until this flushes.
-          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp plugin list --status=active --field=name 2>/dev/null | tr '\n' ' ' | sed 's/^/active plugins: /'" || true
-          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && { wp sg purge 2>&1 || true; } && { wp cache flush 2>&1 || true; }" || true
-          if ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp eval 'if (function_exists(\"sg_cachepress_purge_cache\")) { sg_cachepress_purge_cache(); echo \"purged\n\"; }'"; then
-            echo "OK - SiteGround dynamic cache purge ran"
+          # SiteGround's dynamic cache sits in front of WordPress, so a theme
+          # rsync plus a database sync keeps serving the previous HTML. The
+          # purge goes through SiteGround's own Site Tools socket, which works
+          # without the SG Optimizer plugin being installed.
+          HOST="$(basename "$(dirname "$WP_ROOT")")"
+          read -r -d '' PHP <<'CODE' || true
+          <?php
+          $host = '__HOST__';
+          $sock = '/chroot/tmp/site-tools.sock';
+          if (!file_exists($sock)) { fwrite(STDERR, "site-tools socket missing\n"); exit(2); }
+          $fp = @stream_socket_client('unix://' . $sock, $errno, $errstr, 5);
+          if (!$fp) { fwrite(STDERR, "socket connect failed: $errstr\n"); exit(3); }
+          $req = [
+              'api' => 'domain-all',
+              'cmd' => 'update',
+              'params' => ['flush_cache' => '1', 'id' => $host, 'path' => '/(.*)'],
+              'settings' => ['json' => 1],
+          ];
+          fwrite($fp, json_encode($req) . "\n");
+          $res = fgets($fp, 32768);
+          fclose($fp);
+          echo trim((string) $res) . "\n";
+          CODE
+          PHP="${PHP//__HOST__/$HOST}"
+          if echo "$PHP" | ssh -o BatchMode=yes sg-deploy "php"; then
+            echo "OK - SiteGround dynamic cache purge requested for $HOST"
           else
-            echo "::warning::could not run sg_cachepress_purge_cache() - check the cache plugin"
+            echo "::warning::Site Tools socket purge failed for $HOST"
+            ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp cache flush 2>&1 || true" || true
           fi
 
       - name: Verify over SSH (repo hash vs server hash)
