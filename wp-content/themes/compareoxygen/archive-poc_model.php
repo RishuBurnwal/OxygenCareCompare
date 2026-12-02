@@ -22,8 +22,8 @@ foreach (coc_models() as $model) {
     <section class="page-hero page-hero--mint">
         <div class="container page-hero__inner">
             <p class="eyebrow"><?php esc_html_e('Review library', 'compareoxygen'); ?></p>
-            <h1><?php esc_html_e('Portable oxygen concentrator reviews', 'compareoxygen'); ?></h1>
-            <p class="page-hero__lede"><?php esc_html_e('Every model we have documented, with the specifications the manufacturer publishes, the source for each fact, and the date our editor checked it. Anything unverified is labelled rather than estimated.', 'compareoxygen'); ?></p>
+            <h1><?php esc_html_e('Oxygen concentrator reviews', 'compareoxygen'); ?></h1>
+            <p class="page-hero__lede"><?php esc_html_e('Every model we have documented — portable and home concentrators — with the specifications the manufacturer publishes, the source for each fact, and the date our editor checked it. Anything unverified is labelled rather than estimated.', 'compareoxygen'); ?></p>
             <div class="page-hero__meta">
                 <span><?php echo compareoxygen_icon('layers'); ?><?php echo esc_html(sprintf(_n('%s published record', '%s published records', $total, 'compareoxygen'), number_format_i18n($total))); ?></span>
                 <?php if ($latest) : ?>

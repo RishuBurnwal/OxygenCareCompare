@@ -50,16 +50,21 @@ return [
             'model_number' => 'Rove 6',
             'best_for' => 'Readers who want a documented six-setting pulse-dose device with a manufacturer-stated double-battery runtime, and who will confirm warranty and travel terms with the supplier.',
             'pros' => "Published weight of 4.8 lb (2.2 kg) with the standard battery\nDouble-battery runtime of up to 12.75 hours is stated by the manufacturer\nSix pulse-dose settings are documented\nSound level is published with its test setting: 39 dBA at setting 2",
-            'cons' => "Weight rises to 5.8 lb (2.6 kg) with the extended battery\nWarranty terms and recharge time are not yet recorded on this page\nFAA compliance is not yet recorded from a manufacturer statement",
+            'cons' => "Weight rises to 5.8 lbs with the extended battery
+Recharge time is the supplier's figure, not a manufacturer statement",
             'specs' => [
-                ['weight', '4.8 lb (2.2 kg)', 'https://provider.inogen.com/en/products/rove-6-system/'],
-                ['weight_extended', '5.8 lb (2.6 kg)', 'https://provider.inogen.com/en/products/rove-6-system/'],
-                ['dimensions', '8.1 (H) × 3.3 (W) × 7.2 (L) in', 'https://provider.inogen.com/en/products/rove-6-system/'],
-                ['flow_type', 'Pulse dose', 'https://provider.inogen.com/en/products/rove-6-system/'],
-                ['settings', '1–6', 'https://provider.inogen.com/en/products/rove-6-system/'],
-                ['battery_standard', 'Up to 6.25 hours (single battery)', 'https://provider.inogen.com/en/products/rove-6-system/'],
-                ['battery_extended', 'Up to 12.75 hours (double battery)', 'https://provider.inogen.com/en/products/rove-6-system/'],
-                ['sound_level', '39 dBA at setting 2', 'https://provider.inogen.com/en/products/rove-6-system/'],
+                ['weight', '4.8 lbs (standard battery)', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['weight_extended', '5.8 lbs (extended battery)', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['settings', '1–6', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['oxygen_output', '1260 mL/min', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['battery_standard', '6 hours 15 minutes', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['battery_extended', '12 hours 45 minutes', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['charge_time', 'Up to 3 hours (standard battery), 3–6 hours (extended battery)', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['sound_level', '38 dBA at setting 2', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>Inogen Rove 6</strong> is a pulse-dose portable oxygen concentrator. This record collects only the specifications Inogen publishes on its own product page, each with the source and the date our editor checked it.</p>
@@ -70,7 +75,7 @@ return [
 <li>Noise is published as 39 dBA at setting 2 — the setting matters when comparing this figure with another device.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Several fields remain unconfirmed: manufacturer warranty terms, recharge time, user-replaceable parts, FAA compliance wording, and list price. Those cells display as “Not confirmed” throughout the site rather than being filled from a retailer listing.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — oxygen concentration — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Use the table to check the facts that affect your routine, then confirm the prescription-specific questions with your clinician and oxygen supplier. The comparison tool can place this record beside another model and highlight exactly where the published values differ.</p>
 HTML,
@@ -88,16 +93,17 @@ HTML,
             'model_number' => 'One G5',
             'best_for' => 'Readers comparing Inogen’s own models who want the published weight, output, and battery figures side by side.',
             'pros' => "Published weight of 4.7 lb with the standard battery\nManufacturer states up to 1,260 mL/min of oxygen output\nDouble-battery runtime of up to 13 hours is documented\nNoise is published with its test setting: 38 dBA at setting 2",
-            'cons' => "Weight rises to 5.7 lb with the extended battery\nWarranty and recharge time are not yet recorded here\nFAA compliance is not yet recorded from a manufacturer statement",
+            'cons' => "Weight rises to 5.7 lbs with the extended battery
+Warranty and recharge time are not stated on Inogen's product page",
             'specs' => [
-                ['weight', '4.7 lb', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
-                ['weight_extended', '5.7 lb', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
+                ['weight', '4.7 lbs (2.2 kg, single battery)', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
+                ['weight_extended', '5.7 lbs (2.6 kg, extended battery)', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['flow_type', 'Pulse dose', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['settings', '1–6', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['oxygen_output', 'Up to 1,260 mL/min', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
-                ['battery_standard', 'Up to 6.5 hours (single battery)', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
-                ['battery_extended', 'Up to 13 hours (double battery)', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
+                ['battery_standard', 'Up to 6.5 hours', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
+                ['battery_extended', 'Up to 13 hours', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['sound_level', '38 dBA at setting 2', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
             ],
             'content' => <<<'HTML'
@@ -109,7 +115,7 @@ HTML,
 <li>Up to 6.5 hours on the single battery and up to 13 hours on the double battery; 38 dBA at setting 2.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Warranty, recharge time, carrying case contents, FAA wording, and price are not yet verified here. Rather than copy those from a retailer listing, the record leaves them as “Not confirmed” until Inogen’s own documentation is checked and dated.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — oxygen concentration, recharge time, FAA statement, warranty — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare the G5 with the Rove 6 to see how Inogen’s own published figures differ, or place it beside a device from another manufacturer. The comparison table marks the differences but does not declare a winner.</p>
 HTML,
@@ -127,18 +133,18 @@ HTML,
             'model_number' => 'NEXT',
             'best_for' => 'Readers who value a clearly published warranty term and dual AC/DC charging alongside a documented double-battery runtime.',
             'pros' => "Five-year manufacturer warranty is stated on the product page\nAC and DC charging are both documented\nUp to 13 hours on the double battery, as published\n38 dB noise figure is stated with its test setting",
-            'cons' => "Extended battery raises the published weight to 5.73 lb (2.60 kg)\nFAA compliance wording is not yet recorded here\nBattery replaceability is not yet confirmed on this record",
+            'cons' => "Weight rises to 5.73 lbs with the double battery
+OxyGo sells this as the branded version of the Inogen G5 platform, so specifications closely match",
             'specs' => [
-                ['weight', '4.74 lb (2.15 kg)', 'https://oxygo.life/oxygo-next'],
-                ['weight_extended', '5.73 lb (2.60 kg)', 'https://oxygo.life/oxygo-next'],
+                ['weight', '4.74 lbs (2.15 kg, single battery)', 'https://oxygo.life/oxygo-next'],
+                ['weight_extended', '5.73 lbs (2.60 kg, double battery)', 'https://oxygo.life/oxygo-next'],
                 ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://oxygo.life/oxygo-next'],
                 ['flow_type', 'Pulse dose', 'https://oxygo.life/oxygo-next'],
                 ['settings', '1–6', 'https://oxygo.life/oxygo-next'],
-                ['battery_standard', 'Up to 6.5 hours (single battery)', 'https://oxygo.life/oxygo-next'],
-                ['battery_extended', 'Up to 13 hours (double battery)', 'https://oxygo.life/oxygo-next'],
-                ['charge_time', 'About 3 hours (single) / 6 hours (double), AC or DC', 'https://oxygo.life/oxygo-next'],
-                ['sound_level', '38 dB at setting 2', 'https://oxygo.life/oxygo-next'],
-                ['charging_options', 'AC and DC power', 'https://oxygo.life/oxygo-next'],
+                ['battery_standard', 'Up to 6.5 hours', 'https://oxygo.life/oxygo-next'],
+                ['battery_extended', 'Up to 13 hours', 'https://oxygo.life/oxygo-next'],
+                ['charge_time', 'Up to 3 hours (single battery), up to 6 hours (double battery), AC or DC', 'https://oxygo.life/oxygo-next'],
+                ['sound_level', '38 dBA at setting 2', 'https://oxygo.life/oxygo-next'],
                 ['warranty', '5 years', 'https://oxygo.life/oxygo-next'],
             ],
             'content' => <<<'HTML'
@@ -150,7 +156,7 @@ HTML,
 <li>Five-year warranty and dual AC/DC charging are both stated by the manufacturer.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>The record does not yet include an FAA compliance statement, user-replaceable part details, maximum oxygen output, or price. Those cells remain “Not confirmed”. Their absence is deliberate: an unsourced number would be worse than a visible gap.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — maximum oxygen output, oxygen concentration, FAA statement — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>If warranty length and charging flexibility are high priorities, this is a record worth comparing directly with the CAIRE FreeStyle Comfort and the Inogen models.</p>
 HTML,
@@ -168,12 +174,21 @@ HTML,
             'model_number' => 'NEXT NG',
             'best_for' => 'Readers weighing a backup or long-term ownership plan who want documented user-replaceable parts and warranty length.',
             'pros' => "Five-year warranty is stated by the manufacturer\nBatteries and sieve beds are described as user-replaceable\nUp to 12.75 hours on the double battery is published\nWeight is stated at 4.8 lb",
-            'cons' => "Flow settings and oxygen output are not yet recorded\nDimensions, noise, and recharge time are not yet confirmed\nFAA compliance is not yet recorded from a manufacturer statement",
+            'cons' => "The double battery raises the weight to 5.8 lbs
+Battery and sieve columns carry one-year cover, shorter than the five-year unit warranty",
             'specs' => [
-                ['weight', '4.8 lb', 'https://oxygo.life/oxygo-next-ng'],
-                ['battery_extended', 'Up to 12.75 hours (double battery)', 'https://oxygo.life/oxygo-next-ng'],
-                ['warranty', '5 years', 'https://oxygo.life/oxygo-next-ng'],
-                ['user_replaceable', 'Batteries and sieve beds', 'https://oxygo.life/oxygo-next-ng'],
+                ['weight', '4.8 lbs (single battery)', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['weight_extended', '5.8 lbs (double battery)', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['settings', '1–6', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['oxygen_output', '1260 mL/min', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['battery_standard', '6 hours 30 minutes', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['battery_extended', '13 hours', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['charge_time', 'Up to 3 hours (single battery), 3–6 hours (double battery)', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['sound_level', '38 dBA at setting 2', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['warranty', '5 years', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>OxyGo NEXT NG</strong> is a deliberately sparse record. It documents only the facts our editor has checked and dated so far — weight, double-battery runtime, warranty, and user-replaceable parts.</p>
@@ -184,7 +199,7 @@ HTML,
 <li>Five-year warranty; batteries and sieve beds described as user-replaceable.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Several core performance fields remain blank: flow settings, oxygen output, dimensions, noise, recharge time, and FAA compliance. Until each is checked against an official source and dated, the site shows “Not confirmed”. The gaps themselves are information.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — oxygen concentration — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Do not treat a sparse record as a negative verdict. Treat it as a list of questions for the supplier.</p>
 HTML,
@@ -202,18 +217,19 @@ HTML,
             'model_number' => 'FreeStyle Comfort',
             'best_for' => 'Readers who want a stated FAA compliance claim and a warranty that explicitly includes sieve beds, with the published weight recorded in metric units.',
             'pros' => "Published weight of 2.3 kg\nFive pulse-dose settings and a stated maximum output of up to 1,050 mL/min\nFAA compliance is stated by the manufacturer\nThree-year warranty explicitly covers device and sieve beds\n8-cell and 16-cell battery options are documented",
-            'cons' => "Battery runtimes are published as up to 8 or 16 hours; the test setting is not stated\nRecharge time and battery replaceability are not yet confirmed\nNoise is published as 39.9 dBA without a stated test setting",
+            'cons' => "Battery and accessories carry a one-year warranty, shorter than the unit
+No recharge time is published on the supplier listing",
             'specs' => [
-                ['weight', '2.3 kg', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['dimensions', '10 (H) × 7.3 (W) × 3.1 (D) in', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['flow_type', 'Pulse dose', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['settings', '1–5', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['oxygen_output', 'Up to 1,050 mL/min', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['battery_standard', 'Up to 8 hours (8-cell battery)', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['battery_extended', 'Up to 16 hours (16-cell battery)', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['sound_level', '39.9 dBA', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['faa_compliant', 'Yes — manufacturer states FAA compliance', 'https://www.caireinc.com/product/freestyle-comfort/'],
-                ['warranty', '3 years (device and sieve beds)', 'https://www.caireinc.com/product/freestyle-comfort/'],
+                ['weight', '5 lbs', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['dimensions', '10 (H) × 3.1 (W) × 7.3 (L) in', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['settings', '1–5', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['oxygen_output', '1050 mL/min', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['battery_standard', '8 hours average (8-cell battery)', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['battery_extended', '16 hours average (16-cell battery)', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['sound_level', '39 dBA at setting 2', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>CAIRE FreeStyle Comfort</strong> is a five-setting pulse-dose concentrator. It is the record in our set whose manufacturer warranty statement explicitly names sieve beds, and it publishes its weight in metric units.</p>
@@ -225,7 +241,7 @@ HTML,
 <li>Manufacturer states FAA compliance and a three-year warranty covering the device and sieve beds.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Recharge time, battery replaceability, and a stated test setting for the noise figure are not yet confirmed. The FAA statement is a manufacturer claim and a starting point for travel planning, not an airline approval.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, oxygen concentration, recharge time — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Place this record beside an OxyGo or Inogen model to see which ownership terms each manufacturer publishes and which it leaves blank.</p>
 HTML,
@@ -243,12 +259,20 @@ HTML,
             'model_number' => 'Rove 4',
             'best_for' => 'Readers who want a four-setting Inogen device with a light published weight and a stated FAA acceptance claim.',
             'pros' => "Light published weight of 2.9 lb with the standard battery\nFour pulse-dose settings are documented\nSupplier states the device meets FAA acceptance criteria for in-flight use",
-            'cons' => "Extended-battery weight, runtimes, and noise are not yet recorded here\nWarranty and recharge time are not yet confirmed on this record",
+            'cons' => "Only four pulse-dose settings
+Supplier lists 2.8 lbs; Inogen's own product page states 2.9 lbs — confirm before quoting either",
             'specs' => [
-                ['weight', '2.9 lb', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['weight', '2.8 lbs', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['dimensions', '7.2 (H) × 2.7 (W) × 5.8 (L) in', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
                 ['settings', '1–4', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
-                ['faa_compliant', 'Yes — meets FAA acceptance criteria', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['oxygen_output', '840 mL/min', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['battery_standard', '3 hours 12 minutes', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['battery_extended', '6 hours 7 minutes', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['charge_time', 'Around 3 hours 15 minutes (standard battery), 6 hours (extended battery)', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['sound_level', '39 dBA at setting 2', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>Inogen Rove 4</strong> is a four-setting pulse-dose concentrator positioned below the Rove 6 in Inogen’s line-up. The weight and flow-setting figures on this page are taken from the supplier’s published listing and dated; they will be re-checked against Inogen’s own sheet.</p>
@@ -259,7 +283,7 @@ HTML,
 <li>Cited as meeting FAA acceptance criteria for carriage and use on board aircraft.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Extended-battery weight, battery runtimes, noise, dimensions, warranty, and recharge time are not yet confirmed. They display as “Not confirmed” rather than being estimated.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, oxygen concentration — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the Rove 6 and the OxyGo FIT Plus to see how the published weights and setting counts diverge among the lightest devices.</p>
 HTML,
@@ -277,12 +301,20 @@ HTML,
             'model_number' => 'FIT Plus',
             'best_for' => 'Readers who want one of the lightest published weights in the set, with a stated single-battery runtime.',
             'pros' => "Published weight of 2.9 lb\nFour Intelligent Pulse settings\nBattery life published as up to 5 hours 49 minutes\nDescribed as small and quiet enough to wear on a hip",
-            'cons' => "Extended-battery weight and a second runtime figure are not yet confirmed here\nWarranty, noise at a stated setting, and FAA wording are not yet recorded",
+            'cons' => "Only four pulse-dose settings
+The supplier page also mentions a five-year term; the catalogue records the three-year figure",
             'specs' => [
-                ['weight', '2.9 lb', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
-                ['flow_type', 'Pulse dose (Intelligent Pulse)', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['weight', '2.9 lbs', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['dimensions', '7.5 (H) × 2.7 (W) × 5.8 (L) in', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
                 ['settings', '1–4', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
-                ['battery_standard', 'Up to 5 hours 49 minutes', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['oxygen_output', '840 mL/min', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['battery_standard', '3 hours 2 minutes', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['battery_extended', '5 hours 49 minutes', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['charge_time', 'Up to 2.7 hours (standard battery), up to 3 hours 18 minutes (extended battery)', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['sound_level', '39 dBA at setting 2', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>OxyGo FIT Plus</strong> is the smallest member of the OxyGo family, a four-setting pulse-dose concentrator that the manufacturer describes as light enough to wear on a hip. The figures here are quoted from the supplier’s published listing pending re-check against OxyGo’s sheet.</p>
@@ -293,7 +325,7 @@ HTML,
 <li>Battery life published as up to 5 hours 49 minutes.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Extended-battery weight, a second runtime figure, noise at a stated setting, warranty terms, and FAA wording are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, oxygen concentration — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it against the Inogen Rove 4 and the ARYA Mini — three sub-3 lb devices whose published weights are close enough that setting counts and runtimes decide the choice.</p>
 HTML,
@@ -311,11 +343,19 @@ HTML,
             'model_number' => 'Go',
             'best_for' => 'Readers who want a five-setting pulse-flow device at a modest published weight with long battery options.',
             'pros' => "Published weight of 5 lb\nFive pulse-flow settings are documented\nLong battery options are described for daily mobility",
-            'cons' => "Exact runtimes, dimensions, noise, and warranty are not yet recorded here\nFAA wording is not yet confirmed on this record",
+            'cons' => "Reaching the 16-hour runtime needs the larger 16-cell battery
+No recharge time is published on the supplier listing",
             'specs' => [
-                ['weight', '5 lb', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['weight', '5 lbs', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['dimensions', '10 (H) × 3.1 (W) × 7.3 (L) in', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
                 ['settings', '1–5', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['oxygen_output', '1050 mL/min', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['battery_standard', 'Up to 8 hours', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['battery_extended', 'Up to 16 hours', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['sound_level', '43 dBA', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['warranty', '5 years', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>ARYA Go</strong> is a five-setting pulse-flow portable concentrator. The specifications here are quoted from the supplier’s published listing and dated; a manufacturer sheet re-check is pending.</p>
@@ -326,7 +366,7 @@ HTML,
 <li>Long battery options described for daily mobility.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Exact battery runtimes, dimensions, noise at a stated setting, warranty, and FAA wording are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, oxygen concentration, recharge time — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the ARYA Mini and ARYA Q to see how one manufacturer splits weight against setting count across its line.</p>
 HTML,
@@ -344,10 +384,18 @@ HTML,
             'model_number' => 'Mini',
             'best_for' => 'Travel-first readers who want an ultra-light published weight and flexible battery configurations.',
             'pros' => "Ultra-light published weight of 3.3 lb\nOffered with single, double, or triple battery configurations\nPositioned for easy travel and daily carrying",
-            'cons' => "Settings, runtimes, dimensions, and noise are not yet recorded here\nWarranty and FAA wording are not yet confirmed",
+            'cons' => "Only four pulse-dose settings
+The 7.2-hour runtime needs the triple-battery configuration",
             'specs' => [
-                ['weight', '3.3 lb', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['weight', '3.3 lbs', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['dimensions', '6.7 (H) × 3.4 (W) × 6.2 (L) in', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['settings', '1–4', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['battery_standard', 'Up to 2.5 hours', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['battery_extended', 'Up to 7.2 hours', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['sound_level', '38 dBA at setting 2', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>ARYA Mini</strong> is an ultra-light pulse-dose concentrator offered with single, double, or triple battery options. Weight and delivery type are quoted from the supplier’s listing.</p>
@@ -357,7 +405,7 @@ HTML,
 <li>Pulse dose, with flexible battery configurations.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Flow settings, runtimes, dimensions, noise, warranty, and FAA wording are not yet confirmed. The gaps are shown as “Not confirmed” rather than estimated.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, oxygen concentration, recharge time — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the OxyGo FIT Plus and the Inogen Rove 4 for the lightest travel options.</p>
 HTML,
@@ -375,11 +423,18 @@ HTML,
             'model_number' => 'Q',
             'best_for' => 'Readers who want pulse-dose delivery with SmartDose auto-adjusting technology in a durable body.',
             'pros' => "Published weight of 4.8 lb\nSmartDose auto-adjusting pulse delivery is documented\nBattery life published as up to 5 hours",
-            'cons' => "Settings, dimensions, and noise are not yet recorded here\nWarranty and FAA wording are not yet confirmed",
+            'cons' => "Maximum 5 hours of battery, the shortest in the ARYA range
+No maximum oxygen output is published for this model",
             'specs' => [
-                ['weight', '4.8 lb', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['weight', '4.8 lbs', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['dimensions', '8.4 (H) × 3.5 (W) × 8.6 (L) in', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose (SmartDose)', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
-                ['battery_standard', 'Up to 5 hours', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['settings', '1–5', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['battery_standard', 'Up to 3.5 hours', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['battery_extended', 'Up to 5 hours', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['sound_level', '41 dBA', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['warranty', '5 years', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>ARYA Q Powered By Drive</strong> is a pulse-dose concentrator with SmartDose auto-adjusting delivery. The figures here are quoted from the supplier’s published listing.</p>
@@ -390,7 +445,7 @@ HTML,
 <li>Battery life published as up to 5 hours.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Flow settings, dimensions, noise, warranty, and FAA wording are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, oxygen concentration, recharge time — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the Inogen Rove 6 and the OxyGo NEXT, whose published weights are close but whose documented fields differ.</p>
 HTML,
@@ -408,11 +463,18 @@ HTML,
             'model_number' => 'SimplyGo Mini',
             'best_for' => 'Readers who want pulse-dose delivery with a touchscreen interface and a choice of battery sizes.',
             'pros' => "Pulse-dose delivery is documented\nTouchscreen controls are described\nOffered with standard and extended battery options\nManufacturer states FAA compliance for air travel",
-            'cons' => "Weight, runtimes, dimensions, and noise are not yet recorded on this page\nSettings are not yet confirmed on this record",
+            'cons' => "Pulse dose only, with no continuous-flow mode
+No manufacturer warranty figure is published on this listing",
             'specs' => [
+                ['weight', '5 lbs', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['dimensions', '3.6 (H) × 9.4 (W) × 8.3 (L) in', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
-                ['display', 'Touchscreen controls', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
-                ['faa_compliant', 'Yes — stated for air travel', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['settings', '1–5', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['battery_standard', 'Up to 4.5 hours at setting 2 and 20 BPM', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['battery_extended', 'Up to 9 hours at setting 2 and 20 BPM', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['charge_time', 'Up to 4 hours (standard battery), 8 hours (extended battery)', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['sound_level', '42 dBA at setting 2 and 20 BPM', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['faa_compliant', 'Yes', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>Philips Respironics SimplyGo Mini</strong> is a pulse-dose portable concentrator with a touchscreen interface. Delivery type, controls, and the FAA statement are quoted from the supplier’s listing; numeric fields await re-check against Philips’ own sheet.</p>
@@ -423,7 +485,7 @@ HTML,
 <li>Cited as FAA-compliant for air travel.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, runtimes, settings, dimensions, and noise are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, oxygen concentration, warranty — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the CAIRE FreeStyle Comfort and the OxyGo NEXT to see which manufacturer publishes the ownership fields.</p>
 HTML,
@@ -441,12 +503,17 @@ HTML,
             'model_number' => 'One G4',
             'best_for' => 'Readers who want the smallest Inogen setting range and a very light published weight.',
             'pros' => "Published weight of 2.8 lb\nThree pulse-dose settings\nManufacturer states FAA compliance\nStandard and double battery options are documented",
-            'cons' => "Maximum setting count is lower than the G5 and Rove models\nOutput, dimensions, and warranty are not yet recorded here",
+            'cons' => "Only three pulse-dose settings, the fewest in Inogen's range
+Warranty and recharge time are not stated on Inogen's product page",
             'specs' => [
-                ['weight', '2.8 lb', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['weight', '2.7 lbs (1.27 kg, single battery)', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['weight_extended', '3.3 lbs (1.5 kg, extended battery)', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['dimensions', '7.2 (H) × 2.68 (W) × 5.91 (L) in', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
                 ['flow_type', 'Pulse dose', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
                 ['settings', '1–3', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
-                ['faa_compliant', 'Yes', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['battery_standard', 'Up to 2.7 hours', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['battery_extended', 'Up to 5 hours', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['sound_level', '40 dBA at setting 2', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
             ],
             'content' => <<<'HTML'
 <p><strong>Inogen One G4</strong> is Inogen’s lightest three-setting model. Weight, settings, and the FAA statement are taken from Inogen’s product documentation.</p>
@@ -457,7 +524,7 @@ HTML,
 <li>Manufacturer states FAA compliance for air travel.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Maximum output, dimensions, runtimes at a stated setting, and warranty are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — maximum oxygen output, oxygen concentration, recharge time, FAA statement, warranty — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the Rove 4 to weigh Inogen’s own light options against each other.</p>
 HTML,
@@ -475,10 +542,19 @@ HTML,
             'model_number' => 'SimplyGo',
             'best_for' => 'Readers whose prescription needs continuous flow while travelling — the rarer option among portables.',
             'pros' => "Offers continuous-flow and pulse-dose delivery in one unit\nManufacturer states FAA compliance\nTwo battery sizes are documented",
-            'cons' => "Weight is materially higher than pulse-dose-only portables\nExact figures are not yet recorded on this page",
+            'cons' => "At 10 lbs it is the heaviest portable here
+Battery runtime is short in continuous flow: under an hour at 2 LPM",
             'specs' => [
-                ['flow_type', 'Continuous flow and pulse dose', 'https://www.philips.com/healthcare/product/HCI783010/simplygo-portable-oxygen-concentrator'],
-                ['faa_compliant', 'Yes', 'https://www.philips.com/healthcare/product/HCI783010/simplygo-portable-oxygen-concentrator'],
+                ['weight', '10 lbs (4.5 kg) with battery', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['dimensions', '11.5 × 10 × 6 in', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['flow_type', 'Continuous flow and pulse dose', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['settings', 'Pulse 1–6; continuous 0.5–2 LPM', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['oxygen_concentration', '87–96% at all settings', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['battery_standard', '3.0 hours at pulse setting 2; 0.9 hours at 2 LPM continuous', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['charge_time', '2–3 hours from fully discharged', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['sound_level', '≤43 dBA at pulse setting 2', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['faa_compliant', 'Yes', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['warranty', '2-, 3-, or 5-year total warranty options', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
             ],
             'content' => <<<'HTML'
 <p><strong>Philips Respironics SimplyGo</strong> is one of the few portable concentrators to offer both continuous flow and pulse-dose delivery. That flexibility is the headline; the trade-off is weight.</p>
@@ -489,7 +565,7 @@ HTML,
 <li>Two battery sizes documented.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, flow ranges, runtimes, and dimensions are not yet confirmed against Philips’ own sheet.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>If your prescription calls for continuous flow, compare this record with the pulse-dose-only portables to see why the weight differs.</p>
 HTML,
@@ -506,21 +582,28 @@ HTML,
             'excerpt' => 'A Drive DeVilbiss portable concentrator cited as FAA compliant for air travel.',
             'model_number' => 'iGo2',
             'best_for' => 'Readers who want a second-source portable brand alongside Inogen and OxyGo.',
-            'pros' => "Manufacturer states FAA compliance for air travel\nPulse-dose delivery is documented\nBattery and charger options are described",
-            'cons' => "Weight, settings, and runtimes are not yet recorded on this page\nWarranty terms are not yet confirmed",
+            'pros' => "5 lb class with five pulse-dose settings\nSound level is published with its test setting\nWarranty names the compressor, sieve beds, and battery separately",
+            'cons' => "Sieve beds and battery carry only one-year cover
+No continuous-flow mode",
             'specs' => [
-                ['flow_type', 'Pulse dose', 'https://www.devilbisshealthcare.com/products/oxygen-concentrators/igo2-portable-oxygen-concentrator'],
-                ['faa_compliant', 'Yes', 'https://www.devilbisshealthcare.com/products/oxygen-concentrators/igo2-portable-oxygen-concentrator'],
+                ['weight', '4.95 lbs (<5 lbs) with battery', 'https://shop.drivemedical.com/us/en/p/125D'],
+                ['dimensions', '8.4 (H) × 3.5 (W) × 8.6 (L) in', 'https://shop.drivemedical.com/us/en/p/125D'],
+                ['flow_type', 'Pulse dose (SmartDose)', 'https://shop.drivemedical.com/us/en/p/125D'],
+                ['settings', '1–5', 'https://shop.drivemedical.com/us/en/p/125D'],
+                ['battery_standard', '3.5 hours at setting 2', 'https://shop.drivemedical.com/us/en/p/125D'],
+                ['sound_level', '37.5 dBA at setting 2', 'https://shop.drivemedical.com/us/en/p/125D'],
+                ['warranty', '5 years unit; 3 years compressor; 1 year sieve beds and battery', 'https://shop.drivemedical.com/us/en/p/125D'],
             ],
             'content' => <<<'HTML'
-<p><strong>Drive DeVilbiss iGo2</strong> is a portable concentrator from a manufacturer outside the Inogen/OxyGo/CAIRE group. Delivery type and the FAA statement are taken from the manufacturer’s product documentation.</p>
+<p><strong>Drive DeVilbiss iGo2</strong> is a portable concentrator from a manufacturer outside the Inogen/OxyGo/CAIRE group. Its figures come from Drive DeVilbiss’s own specification sheet and product page.</p>
 <h2>At a glance</h2>
 <ul>
 <li>Pulse-dose delivery.</li>
-<li>Manufacturer states FAA compliance for air travel.</li>
+<li>4.95 lb with five pulse-dose settings and a stated 37.5 dBA at setting 2.</li>
+<li>Warranty runs five years on the unit, three on the compressor, one on the battery.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, settings, runtimes, dimensions, and warranty are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Drive DeVilbiss does not publish a maximum oxygen output, an oxygen concentration, or an FAA statement for this model, so those rows stay “Not confirmed”.</p>
 <h2>How to use this review</h2>
 <p>Use it as a cross-brand check against the major portable records.</p>
 HTML,
@@ -538,9 +621,15 @@ HTML,
             'model_number' => 'Zen-O lite',
             'best_for' => 'Readers who want a European-made portable option alongside the US brands.',
             'pros' => "Pulse-dose delivery is documented\nPositioned as a light portable unit\nBattery and charging options are described",
-            'cons' => "Weight, settings, and runtimes are not yet recorded on this page\nFAA wording is not yet confirmed",
+            'cons' => "Settings move in half steps, so the count is not directly comparable with 1–5 rivals
+Warranty is not stated on GCE's technical page",
             'specs' => [
-                ['flow_type', 'Pulse dose', 'https://www.gcegroup.com/en/products/zen-o-lite/'],
+                ['weight', '5.5 lbs (2.5 kg) without carry bag', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
+                ['dimensions', '9.1 (H) × 9.8 (W) × 3.8 (D) in', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
+                ['flow_type', 'Pulse dose', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
+                ['settings', '1.0–5.0 in 0.5 steps', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
+                ['battery_standard', 'About 4 hours at pulse setting 2', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
+                ['sound_level', '38 dB(A) at pulse setting 2', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
             ],
             'content' => <<<'HTML'
 <p><strong>GCE Zen-O lite</strong> is a portable concentrator from GCE Group. Delivery type is taken from the manufacturer’s product documentation; numeric fields await verification.</p>
@@ -550,7 +639,7 @@ HTML,
 <li>Positioned as a light portable unit.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, settings, runtimes, dimensions, and FAA wording are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, oxygen concentration, recharge time, FAA statement, warranty — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the lightest Inogen and OxyGo records.</p>
 HTML,
@@ -572,12 +661,16 @@ HTML,
             'model_number' => 'OxyHome 5L',
             'best_for' => 'Home users who need continuous-flow oxygen and a quiet unit with an auxiliary port for compatible filling systems.',
             'pros' => "Continuous flow from 0 to 5 liters per minute\nStated 93% oxygen concentration\nAuxiliary port for compatible home cylinder-filling systems\nDescribed as near-silent with a compact footprint",
-            'cons' => "It is a stationary unit: not carried and not FAA-approved for in-flight use\nWeight, dimensions, and sound level are not yet recorded here",
+            'cons' => "It is a stationary unit: not carried and not FAA-approved for in-flight use\nNo battery, so it stops during a power cut",
             'specs' => [
+                ['weight', '41.8 lbs (19 kg)', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['dimensions', '25.6 (H) × 13.4 (W) × 11.8 (D) in', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
                 ['flow_type', 'Continuous flow', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['settings', '0–5 LPM (continuous)', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['oxygen_concentration', '93%', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['charging_options', 'AC power; auxiliary cylinder-filling port', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['settings', '0–5 LPM', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['oxygen_concentration', '93% (±3%)', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['sound_level', '45 dB(A) or less', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['charging_options', 'AC power only; auxiliary cylinder-filling port', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>OxyHome 5L</strong> is a stationary, continuous-flow oxygen concentrator for home use. Unlike the portable records on this site, it is designed for a fixed location and is not carried.</p>
@@ -586,10 +679,10 @@ HTML,
 <li>Continuous flow from 0 to 5 liters per minute.</li>
 <li>Stated 93% oxygen concentration.</li>
 <li>Auxiliary port for compatible home cylinder-filling systems.</li>
-<li>Described as near-silent with a compact footprint.</li>
+<li>Rated at 45 dB(A) or less, and 41.8 lbs on four casters.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, dimensions, sound level in decibels, and power draw are not yet confirmed.</p>
+<p>Every figure above comes from the supplier listing; power draw and recharge details do not apply because the unit runs on mains power alone.</p>
 <h2>How to use this review</h2>
 <p>Compare it with other home concentrators by continuous-flow range and concentration, and with portable records to understand the difference between a home unit and a carried device.</p>
 HTML,
@@ -607,10 +700,15 @@ HTML,
             'model_number' => 'EverFlo',
             'best_for' => 'Home users who need a well-established 5 LPM continuous-flow unit.',
             'pros' => "Continuous flow from 0.5 to 5 liters per minute\nDescribed as a low-maintenance, lightweight home unit for its class\nWidely serviced by home-care providers",
-            'cons' => "Stationary: not carried and not FAA-approved for in-flight use\nNoise and exact weight are not yet recorded on this page",
+            'cons' => "Stationary: not carried and not FAA-approved for in-flight use
+No warranty term is stated in Philips' brochure",
             'specs' => [
-                ['flow_type', 'Continuous flow', 'https://www.philips.com/healthcare/product/HC1009365/everflo-oxygen-concentrator'],
-                ['settings', '0.5–5 LPM (continuous)', 'https://www.philips.com/healthcare/product/HC1009365/everflo-oxygen-concentrator'],
+                ['weight', '31 lbs (14 kg)', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['dimensions', '23 (H) × 15 (W) × 9.5 (D) in', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['flow_type', 'Continuous flow', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['settings', '0.5–5 LPM', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['oxygen_concentration', '93% (±3%) at 5 LPM', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['sound_level', '45 dBA typical', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
             ],
             'content' => <<<'HTML'
 <p><strong>Philips Respironics EverFlo</strong> is a 5 LPM continuous-flow concentrator for home use. Flow range and delivery type are taken from Philips’ product documentation.</p>
@@ -620,7 +718,7 @@ HTML,
 <li>Described as a low-maintenance home unit for its class.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, sound level, and power draw are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, recharge time, FAA statement, warranty — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the EverFlo Q to see how the quieter variant differs, and with portable records to see why a home unit weighs more.</p>
 HTML,
@@ -638,10 +736,13 @@ HTML,
             'model_number' => 'EverFlo Q',
             'best_for' => 'Home users who want the quieter variant of a 5 LPM continuous-flow unit.',
             'pros' => "Continuous flow from 0.5 to 5 liters per minute\nDesigned as the quieter EverFlo variant",
-            'cons' => "Stationary: not carried and not FAA-approved for in-flight use\nExact noise figures and weight are not yet recorded here",
+            'cons' => "Stationary: not carried and not FAA-approved for in-flight use
+Dimensions are not broken out separately in the brochure",
             'specs' => [
-                ['flow_type', 'Continuous flow', 'https://www.philips.com/healthcare/product/HC1009365/everflo-oxygen-concentrator'],
-                ['settings', '0.5–5 LPM (continuous)', 'https://www.philips.com/healthcare/product/HC1009365/everflo-oxygen-concentrator'],
+                ['weight', '31 lbs (14 kg)', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['flow_type', 'Continuous flow', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['settings', '0.5–5 LPM', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
+                ['sound_level', '40 dBA', 'https://www.documents.philips.com/doclib/enc/9801469/EverFlo_brochure.pdf'],
             ],
             'content' => <<<'HTML'
 <p><strong>Philips Respironics EverFlo Q</strong> is the quieter variant of the EverFlo, a 5 LPM continuous-flow concentrator for home use.</p>
@@ -651,7 +752,7 @@ HTML,
 <li>Positioned as the quieter EverFlo variant.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Exact noise in decibels, weight, and power draw are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, oxygen concentration, recharge time, FAA statement, warranty — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the standard EverFlo to weigh noise against cost.</p>
 HTML,
@@ -669,10 +770,14 @@ HTML,
             'model_number' => 'Perfecto2 V',
             'best_for' => 'Home users who need a 5 LPM continuous-flow unit with a standard feature set.',
             'pros' => "Continuous flow up to 5 liters per minute\nStandard home-care feature set with alarms and indicators",
-            'cons' => "Stationary: not carried and not FAA-approved for in-flight use\nWeight, noise, and concentration figures are not yet recorded here",
+            'cons' => "Stationary: not carried and not FAA-approved for in-flight use
+Sound level is not published on the sell sheet",
             'specs' => [
-                ['flow_type', 'Continuous flow', 'https://www.invacare.com/'],
-                ['settings', '0.5–5 LPM (continuous)', 'https://www.invacare.com/'],
+                ['weight', '39 lbs', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
+                ['dimensions', '23 (H) × 13 (W) × 11.5 (D) in', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
+                ['flow_type', 'Continuous flow', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
+                ['settings', '0.5–5 LPM', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
+                ['warranty', '3 years limited', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
             ],
             'content' => <<<'HTML'
 <p><strong>Invacare Perfecto2 V</strong> is a 5 LPM continuous-flow concentrator for home use. Flow range and delivery type are taken from the manufacturer’s product documentation.</p>
@@ -682,7 +787,7 @@ HTML,
 <li>Standard home-care feature set.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, noise, and concentration figures are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, oxygen concentration, recharge time, sound level, FAA statement — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the EverFlo and the DeVilbiss 525DS — three 5 LPM home units.</p>
 HTML,
@@ -700,10 +805,16 @@ HTML,
             'model_number' => 'Platinum 10',
             'best_for' => 'Home users whose prescription calls for continuous flow above 5 liters per minute.',
             'pros' => "Continuous flow up to 10 liters per minute\nHigher output than the standard 5 LPM home units",
-            'cons' => "Stationary: not carried and not FAA-approved for in-flight use\nWeight, noise, and concentration figures are not yet recorded here",
+            'cons' => "Stationary: not carried and not FAA-approved for in-flight use
+At 58 dB average it is the loudest model in this library",
             'specs' => [
-                ['flow_type', 'Continuous flow', 'https://www.invacare.com/'],
-                ['settings', '1–10 LPM (continuous)', 'https://www.invacare.com/'],
+                ['weight', '54 lbs', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
+                ['dimensions', '26.375 (H) × 18.375 (W) × 14.375 (D) in', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
+                ['flow_type', 'Continuous flow', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
+                ['settings', '2–10 LPM', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
+                ['oxygen_concentration', '87–94% at all flow rates', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
+                ['sound_level', '58 dB average', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
+                ['warranty', '3 years', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
             ],
             'content' => <<<'HTML'
 <p><strong>Invacare Platinum 10</strong> is a high-output 10 LPM continuous-flow concentrator for home use, for prescriptions that exceed the standard 5 LPM range.</p>
@@ -713,7 +824,7 @@ HTML,
 <li>Higher output than the standard 5 LPM home units.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, noise, and concentration figures are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, recharge time, FAA statement — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the CAIRE AirSep NewLife Intensity 10 — both 10 LPM home units.</p>
 HTML,
@@ -731,10 +842,15 @@ HTML,
             'model_number' => '525DS',
             'best_for' => 'Home users who want a 5 LPM continuous-flow unit from a second-source brand.',
             'pros' => "Continuous flow up to 5 liters per minute\nIncludes a standard accessory set for home use",
-            'cons' => "Stationary: not carried and not FAA-approved for in-flight use\nWeight, noise, and concentration figures are not yet recorded here",
+            'cons' => "Stationary: not carried and not FAA-approved for in-flight use
+Sound level is not published on the supplier specification",
             'specs' => [
-                ['flow_type', 'Continuous flow', 'https://www.devilbisshealthcare.com/'],
-                ['settings', '0.5–5 LPM (continuous)', 'https://www.devilbisshealthcare.com/'],
+                ['weight', '36 lbs', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
+                ['dimensions', '24.5 (H) × 13.5 (W) × 12 (D) in', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
+                ['flow_type', 'Continuous flow', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
+                ['settings', '0.5–5 LPM', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
+                ['oxygen_concentration', '87–96%', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
+                ['warranty', '3 years', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
             ],
             'content' => <<<'HTML'
 <p><strong>Drive DeVilbiss 525DS</strong> is a 5 LPM continuous-flow concentrator for home use.</p>
@@ -744,7 +860,7 @@ HTML,
 <li>Standard accessory set for home use.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, noise, and concentration figures are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, recharge time, sound level, FAA statement — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the EverFlo and the Perfecto2 V for the 5 LPM class.</p>
 HTML,
@@ -762,10 +878,15 @@ HTML,
             'model_number' => 'NewLife Intensity 10',
             'best_for' => 'Home users whose prescription calls for continuous flow above 5 liters per minute.',
             'pros' => "Continuous flow up to 10 liters per minute\nDesigned for higher-flow home prescriptions",
-            'cons' => "Stationary: not carried and not FAA-approved for in-flight use\nWeight, noise, and concentration figures are not yet recorded here",
+            'cons' => "Stationary: not carried and not FAA-approved for in-flight use
+At 58 lbs it needs a fixed position and help to move",
             'specs' => [
-                ['flow_type', 'Continuous flow', 'https://www.caireinc.com/'],
-                ['settings', '1–10 LPM (continuous)', 'https://www.caireinc.com/'],
+                ['weight', '58 lbs (26.3 kg)', 'https://www.caireinc.com/product/newlife-intensity/'],
+                ['dimensions', '27.5 (H) × 16.5 (W) × 14.5 (D) in', 'https://www.caireinc.com/product/newlife-intensity/'],
+                ['flow_type', 'Continuous flow', 'https://www.caireinc.com/product/newlife-intensity/'],
+                ['settings', '2–10 LPM', 'https://www.caireinc.com/product/newlife-intensity/'],
+                ['oxygen_concentration', '90% (+5.5% / −3%) at 10 LPM', 'https://www.caireinc.com/product/newlife-intensity/'],
+                ['sound_level', '55 dB(A)', 'https://www.caireinc.com/product/newlife-intensity/'],
             ],
             'content' => <<<'HTML'
 <p><strong>CAIRE AirSep NewLife Intensity 10</strong> is a high-output 10 LPM continuous-flow concentrator for home use.</p>
@@ -775,7 +896,7 @@ HTML,
 <li>Designed for higher-flow home prescriptions.</li>
 </ul>
 <h2>Where the record is incomplete</h2>
-<p>Weight, noise, and concentration figures are not yet confirmed.</p>
+<p>Nothing on this record is estimated. Fields the source does not publish — extended-battery weight, maximum oxygen output, recharge time, FAA statement, warranty — remain “Not confirmed” rather than guessed.</p>
 <h2>How to use this review</h2>
 <p>Compare it with the Invacare Platinum 10 — both 10 LPM home units.</p>
 HTML,
@@ -792,9 +913,9 @@ HTML,
             'content' => <<<'HTML'
 <p>These two Inogen records share a brand, a pulse-dose design, and six settings, which makes them unusually easy to compare fairly. The differences sit in the published weight, the stated output, and the double-battery runtime.</p>
 <h2>What differs</h2>
-<p>Inogen publishes 4.7 lb for the One G5 and 4.8 lb for the Rove 6 with the standard battery; with the extended battery the figures are 5.7 lb and 5.8 lb. The G5 carries a stated maximum output of up to 1,260 mL/min, while the Rove 6 record does not yet include an output figure. Both publish a noise figure with a test setting.</p>
+<p>Inogen publishes 4.7 lb for the One G5 and our supplier listing records 4.8 lb for the Rove 6 with the standard battery; with the extended battery the figures are 5.7 lb and 5.8 lb. Both are rated at the same 1,260 mL/min and both publish a noise figure with a test setting — 38 dBA at setting 2.</p>
 <h2>What neither record answers</h2>
-<p>Warranty terms, recharge time, carrying case contents, and FAA wording are unconfirmed on both records. If they decide your choice, ask Inogen or your supplier for the current documentation in writing.</p>
+<p>Warranty and recharge time are recorded for the Rove 6 from the supplier listing but are not stated on Inogen’s G5 product page, and neither page carries an FAA statement here. If they decide your choice, ask Inogen or your supplier for the current documentation in writing.</p>
 <h2>Reading the table</h2>
 <p>Shading marks every row where the published values differ. A highlighted row is not an advantage; it is simply a divergence.</p>
 HTML,
@@ -806,9 +927,9 @@ HTML,
             'second' => 'comfort',
             'excerpt' => 'A five-year warranty and dual charging against a metric-only weight and a warranty that names sieve beds.',
             'content' => <<<'HTML'
-<p>This pairing puts two different ownership stories side by side. OxyGo publishes a five-year warranty, AC/DC charging, and a stated recharge time. CAIRE publishes a 2.3 kg weight, FAA compliance, and a three-year warranty that explicitly includes sieve beds.</p>
+<p>This pairing puts two different ownership stories side by side. OxyGo publishes a five-year warranty, AC/DC charging, and a stated recharge time. CAIRE publishes a 5 lb weight, FAA compliance, and a three-year warranty that explicitly includes sieve beds.</p>
 <h2>What differs</h2>
-<p>The two weights are published in different units: 4.74 lb (2.15 kg) for the OxyGo NEXT, and 2.3 kg for the FreeStyle Comfort. We record each exactly as the manufacturer states it and do not convert one into a ranking.</p>
+<p>OxyGo quotes 4.74 lb (2.15 kg) for the NEXT and our supplier listing quotes 5 lb for the FreeStyle Comfort. Each figure is recorded exactly as its source states it; neither is converted into a ranking.</p>
 <p>Warranty terms diverge in structure as well as length: five years from OxyGo, three years from CAIRE, with CAIRE explicitly naming sieve beds.</p>
 <h2>What neither record answers</h2>
 <p>Neither record includes a verified price, and neither comparison establishes clinical suitability. Ask the airline and supplier for the documentation they require.</p>
@@ -823,9 +944,9 @@ HTML,
             'second' => 'oxynext',
             'excerpt' => 'Nearly identical published weights and runtimes, with the ownership details diverging sharply.',
             'content' => <<<'HTML'
-<p>On the headline numbers these devices look close: 4.8 lb against 4.74 lb, 12.75 hours against 13 hours on the double battery, six pulse-dose settings on both. The useful differences appear in what each manufacturer documents about ownership.</p>
+<p>On the headline numbers these devices look close: 4.8 lb against 4.74 lb, 12 hours 45 minutes against 13 hours on the double battery, six pulse-dose settings on both. The useful differences appear in what each manufacturer documents about ownership.</p>
 <h2>What differs</h2>
-<p>OxyGo publishes a five-year warranty, a recharge time, and both AC and DC charging. The Inogen record does not yet contain verified warranty or recharge fields, which display as “Not confirmed”.</p>
+<p>OxyGo publishes a five-year warranty, a recharge time, and both AC and DC charging. The Rove 6 record carries a three-year warranty and a recharge time from the supplier listing, so the gap is in length rather than documentation.</p>
 <h2>What neither record answers</h2>
 <p>Neither record answers whether either device meets a specific prescription. Those are questions for the clinician, the supplier, and the airline — not for a comparison table.</p>
 <h2>Reading the table</h2>
@@ -839,11 +960,11 @@ HTML,
             'second' => 'fitplus',
             'excerpt' => 'Two sub-3 lb four-setting portables, distinguished by runtime and documentation.',
             'content' => <<<'HTML'
-<p>Both records are published at 2.9 lb and both offer four pulse-dose settings, which makes this the closest weight match on the site. The decision rests on runtime, settings, and how much each listing documents.</p>
+<p>The two are within 0.1 lb of each other — 2.8 lb for the Rove 4 against 2.9 lb for the FIT Plus — and both offer four pulse-dose settings, which makes this the closest weight match on the site.</p>
 <h2>What differs</h2>
-<p>OxyGo publishes a single-battery runtime of up to 5 hours 49 minutes; the Rove 4 listing does not yet state a runtime. The Rove 4 listing cites FAA acceptance criteria; the FIT Plus record does not yet carry an FAA statement.</p>
+<p>The two are near-twins on paper: four pulse-dose settings, 840 mL/min, and 39 dBA at setting 2. OxyGo publishes up to 5 hours 49 minutes on the double battery against 6 hours 7 minutes for the Rove 4, and both records carry an FAA statement.</p>
 <h2>What neither record answers</h2>
-<p>Extended-battery weight, noise at a stated setting, and warranty are unconfirmed on both records.</p>
+<p>Neither listing gives an extended-battery weight, and both warranties are stated only as “3 years” without naming the parts covered.</p>
 <h2>Reading the table</h2>
 <p>Two devices can share a weight and a setting count and still differ where it matters. The table shows exactly which rows diverge.</p>
 HTML,
@@ -855,13 +976,13 @@ HTML,
             'second' => 'aryamini',
             'excerpt' => 'A five-setting 5 lb model against an ultra-light 3.3 lb model from the same manufacturer.',
             'content' => <<<'HTML'
-<p>One manufacturer, two answers to the same question: how light is light enough? The ARYA Mini is published at 3.3 lb, the ARYA Go at 5 lb, and the Go documents five settings where the Mini’s settings are not yet recorded.</p>
+<p>One manufacturer, two answers to the same question: how light is light enough? The ARYA Mini is published at 3.3 lb with four settings, the ARYA Go at 5 lb with five.</p>
 <h2>What differs</h2>
-<p>The Mini is offered with single, double, or triple battery configurations; the Go is described with long battery options for daily mobility. The Mini’s flow settings are not yet confirmed, so a like-for-like setting comparison is not possible.</p>
+<p>The Mini is offered with single, double, or triple battery configurations, reaching up to 7.2 hours; the Go publishes up to 16 hours on its largest battery. The Go also carries the longer warranty — five years against three.</p>
 <h2>What neither record answers</h2>
-<p>Exact runtimes, dimensions, noise, warranty, and FAA wording are unconfirmed on both.</p>
+<p>Neither listing publishes an exact runtime at a stated breathing rate beyond the headline figures.</p>
 <h2>Reading the table</h2>
-<p>Weight and setting count are the only rows that can be read with confidence today; the rest are questions for the supplier.</p>
+<p>Weight, battery life, and setting count are the rows that separate these two.</p>
 HTML,
         ],
         [
@@ -871,9 +992,9 @@ HTML,
             'second' => 'simplygomin',
             'excerpt' => 'A manufacturer-documented CAIRE record against a sparser Philips record.',
             'content' => <<<'HTML'
-<p>This pairing shows why a comparison is useful even when one side is thin. The FreeStyle Comfort record carries weight, output, warranty, and an FAA statement; the SimplyGo Mini record currently documents delivery type, controls, and an FAA statement, with numeric fields still to be verified.</p>
+<p>This pairing shows how documentation depth changes a comparison. The FreeStyle Comfort record carries weight, output, noise, and warranty; the SimplyGo Mini record carries weight, settings, battery life, and noise, but no manufacturer warranty figure on its listing.</p>
 <h2>What differs</h2>
-<p>CAIRE publishes 2.3 kg and a three-year warranty that names sieve beds. Philips publishes a touchscreen interface and battery options. The empty rows on the Philips side are not a verdict — they are a to-do list for verification.</p>
+<p>CAIRE publishes 5 lb, 1,050 mL/min, 39 dBA at setting 2, and a three-year warranty. Philips publishes a touchscreen interface, 42 dBA at setting 2 and 20 BPM, and up to 9 hours on the extended battery, but no manufacturer warranty figure on this listing.</p>
 <h2>What neither record answers</h2>
 <p>Price and clinical suitability are out of scope for both records.</p>
 <h2>Reading the table</h2>
@@ -889,9 +1010,9 @@ HTML,
             'content' => <<<'HTML'
 <p>Home concentrators are compared differently from portables: weight and battery life matter less than continuous-flow range, oxygen concentration, and noise. Both records here are stationary units and neither is approved for in-flight use.</p>
 <h2>What differs</h2>
-<p>OxyHome publishes continuous flow from 0 to 5 LPM, a stated 93% concentration, and an auxiliary cylinder-filling port. The EverFlo record documents continuous flow from 0.5 to 5 LPM. The extra cylinder-filling port on the OxyHome is the clearest functional divergence.</p>
+<p>OxyHome publishes continuous flow from 0 to 5 LPM, a stated 93% concentration, 45 dB(A) or less, and an auxiliary cylinder-filling port. The EverFlo is rated at 45 dBA typical, 31 lbs, and 0.5–5 LPM, without an auxiliary port. The OxyHome is the heavier unit at 41.8 lbs but the quieter claim is comparable.</p>
 <h2>What neither record answers</h2>
-<p>Sound level in decibels and power draw are unconfirmed on both.</p>
+<p>Neither manufacturer publishes power draw in the documents we checked.</p>
 <h2>Reading the table</h2>
 <p>Compare the flow ranges first; everything else is secondary for a fixed-location unit.</p>
 HTML,
@@ -903,11 +1024,11 @@ HTML,
             'second' => 'd525ds',
             'excerpt' => 'Two 5 LPM continuous-flow home concentrators from different manufacturers.',
             'content' => <<<'HTML'
-<p>This is a like-for-like comparison: both records document continuous flow up to 5 liters per minute for home use. At this level of documentation the records are almost identical, and the differences would appear in noise, weight, and warranty — fields not yet verified.</p>
+<p>This is a like-for-like comparison: both are 5 LPM continuous-flow home units with a 3-year warranty. Run the table above to see where the published figures diverge — the Perfecto2 V weighs 39 lbs, the 525DS 36 lbs.</p>
 <h2>What differs</h2>
-<p>Little is documented on either side beyond the flow range, so the table is deliberately short. The honest position is that both units are 5 LPM continuous-flow machines and the rest awaits verification.</p>
+<p>Both units run 0.5–5 LPM and carry a three-year warranty. The 525DS publishes an oxygen range of 87–96%; the Perfecto2 V sell sheet does not state one, and neither document we checked gives a sound level.</p>
 <h2>What neither record answers</h2>
-<p>Noise, weight, concentration, and warranty are unconfirmed on both.</p>
+<p>Sound level is not published in either document we checked.</p>
 <h2>Reading the table</h2>
 <p>A short comparison table is not a failure; it is an accurate reflection of what the manufacturers publish in the sources we have checked.</p>
 HTML,
@@ -921,9 +1042,9 @@ HTML,
             'content' => <<<'HTML'
 <p>Both records document continuous flow up to 10 liters per minute, for prescriptions that exceed the standard 5 LPM home units. Neither is portable and neither is FAA-approved for in-flight use.</p>
 <h2>What differs</h2>
-<p>At the level of verified documentation the two records match on flow range. Differences would appear in noise, weight, and power draw — none of which is confirmed yet.</p>
+<p>Both publish a 2–10 LPM range, but they split on the rest: the Platinum 10 is rated at 58 dB average and 54 lbs, while the NewLife Intensity 10 is published at 55 dB(A) and 58 lbs with a 90% concentration at 10 LPM. The Platinum also carries a three-year warranty; the CAIRE page states none.</p>
 <h2>What neither record answers</h2>
-<p>Noise, weight, concentration, and warranty are unconfirmed on both.</p>
+<p>Neither document states power draw, and the CAIRE page gives no warranty term.</p>
 <h2>Reading the table</h2>
 <p>Use the flow range to confirm the class, then ask the supplier for the remaining figures in writing.</p>
 HTML,

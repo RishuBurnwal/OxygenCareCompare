@@ -39,6 +39,23 @@ function compareoxygen_enqueue_assets(): void {
 }
 add_action('wp_enqueue_scripts', 'compareoxygen_enqueue_assets');
 
+/**
+ * Order the review library by the catalogue's own sequence.
+ *
+ * The default date ordering put the newest-imported records first, so Home
+ * concentrators appeared above portables and the list read as unsorted. The
+ * catalogue's menu_order already runs Portable (1-15) then Home (16-22).
+ */
+function compareoxygen_order_model_archive(WP_Query $query): void {
+    if (is_admin() || !$query->is_main_query() || !$query->is_post_type_archive('poc_model')) {
+        return;
+    }
+    $query->set('orderby', ['menu_order' => 'ASC', 'title' => 'ASC']);
+    $query->set('order', 'ASC');
+    $query->set('posts_per_page', 30);
+}
+add_action('pre_get_posts', 'compareoxygen_order_model_archive');
+
 function compareoxygen_favicon(): void {
     $icon = get_template_directory_uri() . '/assets/img/favicon.svg';
     printf('<link rel="icon" href="%s" type="image/svg+xml">' . "\n", esc_url($icon));
@@ -337,6 +354,7 @@ function compareoxygen_product_card(int $model_id, array $args = []): void {
     $settings = coc_spec($model_id, 'settings')['display'];
     $noise = coc_spec($model_id, 'sound_level')['display'];
     $brand = coc_brand_of($model_id);
+    $device_type = (string) get_post_meta($model_id, '_coc_type', true);
     $award = coc_award_label($model_id);
     $verified = coc_verified_count($model_id);
     $compare_target = coc_compare_tool_url();
@@ -354,7 +372,7 @@ function compareoxygen_product_card(int $model_id, array $args = []): void {
             <p class="illustration-note"><?php esc_html_e('Technical illustration', 'compareoxygen'); ?></p>
         </div>
         <div class="product-card__body">
-            <p class="product-card__brand"><?php echo esc_html($brand); ?></p>
+            <p class="product-card__brand"><?php echo esc_html($brand); ?><?php if ($device_type) : ?><span class="muted"> · <?php echo esc_html($device_type); ?></span><?php endif; ?></p>
             <h3 class="product-card__title"><a href="<?php echo esc_url(get_permalink($model_id)); ?>"><?php echo esc_html(get_the_title($model_id)); ?></a></h3>
             <?php if ($args['show_summary']) : ?>
                 <p class="product-card__summary"><?php echo esc_html(wp_trim_words(get_the_excerpt($model_id), 20)); ?></p>
