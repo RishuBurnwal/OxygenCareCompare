@@ -282,7 +282,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     env:
-      WP_ROOT: ${{ secrets.DEPLOY_PATH_PROD || '/home/customer/www/anuranjanv19.sg-host.com/public_html' }}
+      WP_ROOT: ${{ secrets.DEPLOY_PATH_PROD || '/home/customer/www/compareoxygenconcentrators.com/public_html' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4

@@ -7,14 +7,14 @@ date, so the site can make claims a comparison shopper can actually check.
 
 | | |
 |---|---|
-| **Live site** | <https://anuranjanv19.sg-host.com> |
+| **Live site** | <https://www.compareoxygenconcentrators.com> |
 | **Repository** | `RishuBurnwal/OxygenCareCompare` (public) |
 | **Platform** | WordPress 6.6+ on PHP 8.3 |
 | **Theme** | `compareoxygen` 1.0.0 |
 | **Core plugin** | `coc-core` 0.2.0 |
 
-> The intended public domain (`compareoxygenconcentrators.com`) is referenced in the theme
-> header but is not yet pointed at this deployment.
+> The public domain `https://www.compareoxygenconcentrators.com` is live and is the WordPress address/site address.
+> The retired SiteGround temporary hostname (`*.sg-host.com`) has been replaced: deploys now target the real domain's web root over `ssh.compareoxygenconcentrators.com`.
 
 ---
 
