@@ -228,6 +228,21 @@ jobs:
             echo "::warning::catalogue sync file not present on the server - skipped"
           fi
 
+      - name: Purge page cache so the new HTML is actually served
+        if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
+        run: |
+          set -euo pipefail
+          # SiteGround's dynamic cache sits in front of WordPress. A theme
+          # rsync plus a database sync leaves the cached HTML in place, so the
+          # site keeps rendering the previous templates until this flushes.
+          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp plugin list --status=active --field=name 2>/dev/null | tr '\n' ' ' | sed 's/^/active plugins: /'" || true
+          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && { wp sg purge 2>&1 || true; } && { wp cache flush 2>&1 || true; }" || true
+          if ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp eval 'if (function_exists(\"sg_cachepress_purge_cache\")) { sg_cachepress_purge_cache(); echo \"purged\n\"; }'"; then
+            echo "OK - SiteGround dynamic cache purge ran"
+          else
+            echo "::warning::could not run sg_cachepress_purge_cache() - check the cache plugin"
+          fi
+
       - name: Verify over SSH (repo hash vs server hash)
         if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
         run: |
@@ -444,6 +459,21 @@ jobs:
             echo "OK - catalogue synced into the WordPress database"
           else
             echo "::warning::catalogue sync file not present on the server - skipped"
+          fi
+
+      - name: Purge page cache so the new HTML is actually served
+        if: ${{ github.event_name == 'push' || inputs.dry_run_only == false }}
+        run: |
+          set -euo pipefail
+          # SiteGround's dynamic cache sits in front of WordPress. A theme
+          # rsync plus a database sync leaves the cached HTML in place, so the
+          # site keeps rendering the previous templates until this flushes.
+          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp plugin list --status=active --field=name 2>/dev/null | tr '\n' ' ' | sed 's/^/active plugins: /'" || true
+          ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && { wp sg purge 2>&1 || true; } && { wp cache flush 2>&1 || true; }" || true
+          if ssh -o BatchMode=yes sg-deploy "cd '$WP_ROOT' && wp eval 'if (function_exists(\"sg_cachepress_purge_cache\")) { sg_cachepress_purge_cache(); echo \"purged\n\"; }'"; then
+            echo "OK - SiteGround dynamic cache purge ran"
+          else
+            echo "::warning::could not run sg_cachepress_purge_cache() - check the cache plugin"
           fi
 
       - name: Verify over SSH (repo hash vs server hash)
