@@ -98,6 +98,8 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
         </div>
     </div>
 
+    <?php compareoxygen_pick_band(); ?>
+
     <section class="section" id="top-picks">
         <div class="container">
             <div class="section-head">

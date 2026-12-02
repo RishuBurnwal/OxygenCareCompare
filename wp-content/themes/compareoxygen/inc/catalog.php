@@ -53,8 +53,8 @@ return [
             'cons' => "Weight rises to 5.8 lbs with the extended battery
 Recharge time is the supplier's figure, not a manufacturer statement",
             'specs' => [
-                ['weight', '4.8 lbs (standard battery)', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
-                ['weight_extended', '5.8 lbs (extended battery)', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['weight', '4.8 lbs (2.2 kg), standard battery', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
+                ['weight_extended', '5.8 lbs (2.6 kg), extended battery', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
                 ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
                 ['settings', '1–6', 'https://www.oxygencaresupply.com/product/inogen-rove-6-portable-oxygen-concentrator/'],
@@ -96,8 +96,8 @@ HTML,
             'cons' => "Weight rises to 5.7 lbs with the extended battery
 Warranty and recharge time are not stated on Inogen's product page",
             'specs' => [
-                ['weight', '4.7 lbs (2.2 kg, single battery)', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
-                ['weight_extended', '5.7 lbs (2.6 kg, extended battery)', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
+                ['weight', '4.7 lbs (2.2 kg), single battery', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
+                ['weight_extended', '5.7 lbs (2.6 kg), extended battery', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['flow_type', 'Pulse dose', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
                 ['settings', '1–6', 'https://provider.inogen.com/en/products/inogen-one-g5-system/'],
@@ -136,8 +136,8 @@ HTML,
             'cons' => "Weight rises to 5.73 lbs with the double battery
 OxyGo sells this as the branded version of the Inogen G5 platform, so specifications closely match",
             'specs' => [
-                ['weight', '4.74 lbs (2.15 kg, single battery)', 'https://oxygo.life/oxygo-next'],
-                ['weight_extended', '5.73 lbs (2.60 kg, double battery)', 'https://oxygo.life/oxygo-next'],
+                ['weight', '4.74 lbs (2.15 kg), single battery', 'https://oxygo.life/oxygo-next'],
+                ['weight_extended', '5.73 lbs (2.60 kg), double battery', 'https://oxygo.life/oxygo-next'],
                 ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://oxygo.life/oxygo-next'],
                 ['flow_type', 'Pulse dose', 'https://oxygo.life/oxygo-next'],
                 ['settings', '1–6', 'https://oxygo.life/oxygo-next'],
@@ -177,8 +177,8 @@ HTML,
             'cons' => "The double battery raises the weight to 5.8 lbs
 Battery and sieve columns carry one-year cover, shorter than the five-year unit warranty",
             'specs' => [
-                ['weight', '4.8 lbs (single battery)', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
-                ['weight_extended', '5.8 lbs (double battery)', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['weight', '4.8 lbs (2.2 kg), single battery', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
+                ['weight_extended', '5.8 lbs (2.6 kg), double battery', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
                 ['dimensions', '8.15 (H) × 3.26 (W) × 7.19 (L) in', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
                 ['settings', '1–6', 'https://www.oxygencaresupply.com/product/oxygo-next-ng-portable-oxygen-concentrator/'],
@@ -220,7 +220,7 @@ HTML,
             'cons' => "Battery and accessories carry a one-year warranty, shorter than the unit
 No recharge time is published on the supplier listing",
             'specs' => [
-                ['weight', '5 lbs', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
+                ['weight', '5 lbs (2.3 kg)', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
                 ['dimensions', '10 (H) × 3.1 (W) × 7.3 (L) in', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
                 ['settings', '1–5', 'https://www.oxygencaresupply.com/product/caire-freestyle-comfort-portable-oxygen-concentrator/'],
@@ -262,7 +262,7 @@ HTML,
             'cons' => "Only four pulse-dose settings
 Supplier lists 2.8 lbs; Inogen's own product page states 2.9 lbs — confirm before quoting either",
             'specs' => [
-                ['weight', '2.8 lbs', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
+                ['weight', '2.8 lbs (1.3 kg)', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
                 ['dimensions', '7.2 (H) × 2.7 (W) × 5.8 (L) in', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
                 ['settings', '1–4', 'https://www.oxygencaresupply.com/product/inogen-rove-4-portable-oxygen-concentrator/'],
@@ -304,7 +304,7 @@ HTML,
             'cons' => "Only four pulse-dose settings
 The supplier page also mentions a five-year term; the catalogue records the three-year figure",
             'specs' => [
-                ['weight', '2.9 lbs', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
+                ['weight', '2.9 lbs (1.3 kg)', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
                 ['dimensions', '7.5 (H) × 2.7 (W) × 5.8 (L) in', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
                 ['settings', '1–4', 'https://www.oxygencaresupply.com/product/oxygo-fit-plus-portable-oxygen-concentrator/'],
@@ -346,7 +346,7 @@ HTML,
             'cons' => "Reaching the 16-hour runtime needs the larger 16-cell battery
 No recharge time is published on the supplier listing",
             'specs' => [
-                ['weight', '5 lbs', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
+                ['weight', '5 lbs (2.3 kg)', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
                 ['dimensions', '10 (H) × 3.1 (W) × 7.3 (L) in', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
                 ['settings', '1–5', 'https://www.oxygencaresupply.com/product/arya-go-portable-oxygen-concentrator/'],
@@ -387,7 +387,7 @@ HTML,
             'cons' => "Only four pulse-dose settings
 The 7.2-hour runtime needs the triple-battery configuration",
             'specs' => [
-                ['weight', '3.3 lbs', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
+                ['weight', '3.3 lbs (1.5 kg)', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
                 ['dimensions', '6.7 (H) × 3.4 (W) × 6.2 (L) in', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
                 ['settings', '1–4', 'https://www.oxygencaresupply.com/product/arya-mini-portable-oxygen-concentrator/'],
@@ -426,7 +426,7 @@ HTML,
             'cons' => "Maximum 5 hours of battery, the shortest in the ARYA range
 No maximum oxygen output is published for this model",
             'specs' => [
-                ['weight', '4.8 lbs', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
+                ['weight', '4.8 lbs (2.2 kg)', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
                 ['dimensions', '8.4 (H) × 3.5 (W) × 8.6 (L) in', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose (SmartDose)', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
                 ['settings', '1–5', 'https://www.oxygencaresupply.com/product/arya-q-powered-by-drive-portable-oxygen-concentrator/'],
@@ -466,7 +466,7 @@ HTML,
             'cons' => "Pulse dose only, with no continuous-flow mode
 No manufacturer warranty figure is published on this listing",
             'specs' => [
-                ['weight', '5 lbs', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
+                ['weight', '5 lbs (2.3 kg)', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
                 ['dimensions', '3.6 (H) × 9.4 (W) × 8.3 (L) in', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
                 ['flow_type', 'Pulse dose', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
                 ['settings', '1–5', 'https://www.oxygencaresupply.com/product/philips-respironics-simplygo-mini-portable-oxygen-concentrator/'],
@@ -506,8 +506,8 @@ HTML,
             'cons' => "Only three pulse-dose settings, the fewest in Inogen's range
 Warranty and recharge time are not stated on Inogen's product page",
             'specs' => [
-                ['weight', '2.7 lbs (1.27 kg, single battery)', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
-                ['weight_extended', '3.3 lbs (1.5 kg, extended battery)', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['weight', '2.7 lbs (1.27 kg), single battery', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
+                ['weight_extended', '3.3 lbs (1.5 kg), extended battery', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
                 ['dimensions', '7.2 (H) × 2.68 (W) × 5.91 (L) in', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
                 ['flow_type', 'Pulse dose', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
                 ['settings', '1–3', 'https://provider.inogen.com/en/products/inogen-one-g4-system/'],
@@ -545,7 +545,7 @@ HTML,
             'cons' => "At 10 lbs it is the heaviest portable here
 Battery runtime is short in continuous flow: under an hour at 2 LPM",
             'specs' => [
-                ['weight', '10 lbs (4.5 kg) with battery', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
+                ['weight', '10 lbs (4.5 kg), with battery', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
                 ['dimensions', '11.5 × 10 × 6 in', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
                 ['flow_type', 'Continuous flow and pulse dose', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
                 ['settings', 'Pulse 1–6; continuous 0.5–2 LPM', 'https://www.documents.philips.com/doclib/enc/9804400/SimplyGo-Spec-Sheet.pdf'],
@@ -586,7 +586,7 @@ HTML,
             'cons' => "Sieve beds and battery carry only one-year cover
 No continuous-flow mode",
             'specs' => [
-                ['weight', '4.95 lbs (<5 lbs) with battery', 'https://shop.drivemedical.com/us/en/p/125D'],
+                ['weight', '4.95 lbs (2.25 kg), with battery', 'https://shop.drivemedical.com/us/en/p/125D'],
                 ['dimensions', '8.4 (H) × 3.5 (W) × 8.6 (L) in', 'https://shop.drivemedical.com/us/en/p/125D'],
                 ['flow_type', 'Pulse dose (SmartDose)', 'https://shop.drivemedical.com/us/en/p/125D'],
                 ['settings', '1–5', 'https://shop.drivemedical.com/us/en/p/125D'],
@@ -624,7 +624,7 @@ HTML,
             'cons' => "Settings move in half steps, so the count is not directly comparable with 1–5 rivals
 Warranty is not stated on GCE's technical page",
             'specs' => [
-                ['weight', '5.5 lbs (2.5 kg) without carry bag', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
+                ['weight', '5.5 lbs (2.5 kg), without carry bag', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
                 ['dimensions', '9.1 (H) × 9.8 (W) × 3.8 (D) in', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
                 ['flow_type', 'Pulse dose', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
                 ['settings', '1.0–5.0 in 0.5 steps', 'https://us.gcegroup.com/zen-o-lite-technical-information'],
@@ -663,14 +663,14 @@ HTML,
             'pros' => "Continuous flow from 0 to 5 liters per minute\nStated 93% oxygen concentration\nAuxiliary port for compatible home cylinder-filling systems\nDescribed as near-silent with a compact footprint",
             'cons' => "It is a stationary unit: not carried and not FAA-approved for in-flight use\nNo battery, so it stops during a power cut",
             'specs' => [
-                ['weight', '41.8 lbs (19 kg)', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['dimensions', '25.6 (H) × 13.4 (W) × 11.8 (D) in', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['flow_type', 'Continuous flow', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['settings', '0–5 LPM', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['oxygen_concentration', '93% (±3%)', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['sound_level', '45 dB(A) or less', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['charging_options', 'AC power only; auxiliary cylinder-filling port', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
-                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['weight', '41.8 lbs (19 kg)', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['dimensions', '25.6 (H) × 13.4 (W) × 11.8 (D) in', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['flow_type', 'Continuous flow', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['settings', '0–5 LPM', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['oxygen_concentration', '93% (±3%)', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['sound_level', '45 dB(A) or less', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['charging_options', 'AC power only; auxiliary cylinder-filling port', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
+                ['warranty', '3 years', 'https://www.oxygencaresupply.com/product/oxygo-oxyhome-5l-stationary-oxygen-concentrator/'],
             ],
             'content' => <<<'HTML'
 <p><strong>OxyHome 5L</strong> is a stationary, continuous-flow oxygen concentrator for home use. Unlike the portable records on this site, it is designed for a fixed location and is not carried.</p>
@@ -773,7 +773,7 @@ HTML,
             'cons' => "Stationary: not carried and not FAA-approved for in-flight use
 Sound level is not published on the sell sheet",
             'specs' => [
-                ['weight', '39 lbs', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
+                ['weight', '39 lbs (17.7 kg)', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
                 ['dimensions', '23 (H) × 13 (W) × 11.5 (D) in', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
                 ['flow_type', 'Continuous flow', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
                 ['settings', '0.5–5 LPM', 'https://www.spinlife.com/files/IRC5PO2_sell-sheet.pdf'],
@@ -808,7 +808,7 @@ HTML,
             'cons' => "Stationary: not carried and not FAA-approved for in-flight use
 At 58 dB average it is the loudest model in this library",
             'specs' => [
-                ['weight', '54 lbs', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
+                ['weight', '54 lbs (24.5 kg)', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
                 ['dimensions', '26.375 (H) × 18.375 (W) × 14.375 (D) in', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
                 ['flow_type', 'Continuous flow', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
                 ['settings', '2–10 LPM', 'https://www.spinlife.com/files/IRC10LX_sell-sheet.pdf'],
@@ -845,7 +845,7 @@ HTML,
             'cons' => "Stationary: not carried and not FAA-approved for in-flight use
 Sound level is not published on the supplier specification",
             'specs' => [
-                ['weight', '36 lbs', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
+                ['weight', '36 lbs (16.3 kg)', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
                 ['dimensions', '24.5 (H) × 13.5 (W) × 12 (D) in', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
                 ['flow_type', 'Continuous flow', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],
                 ['settings', '0.5–5 LPM', 'https://shop.drivemedical.com/us/en/p/525DS-QEW'],

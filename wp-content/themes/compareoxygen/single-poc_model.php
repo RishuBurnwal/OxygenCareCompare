@@ -22,6 +22,7 @@ while (have_posts()) :
     $cons = coc_cons($model_id);
     $prepared = compareoxygen_prepare_content(apply_filters('the_content', get_the_content()));
     $compare_url = add_query_arg(['first' => $model_id], coc_compare_tool_url());
+    $photo = coc_product_image_url($model_id);
 
     $quick_keys = [
         'weight' => __('Weight', 'compareoxygen'),
@@ -49,8 +50,13 @@ while (have_posts()) :
                     <?php if ($award) : ?>
                         <span class="badge badge--award"><?php echo compareoxygen_icon('spark'); ?><?php echo esc_html($award); ?></span>
                     <?php endif; ?>
-                    <?php compareoxygen_device_illustration('standard', $verified > 14 ? 'navy' : 'teal'); ?>
-                    <span class="review-media__note"><?php esc_html_e('Technical illustration · not a product photo', 'compareoxygen'); ?></span>
+                    <?php if ($photo) : ?>
+                        <img class="review-media__photo" src="<?php echo esc_url($photo); ?>" alt="<?php echo esc_attr(get_the_title()); ?>" loading="eager" decoding="async">
+                        <span class="review-media__note"><?php esc_html_e('Product photo · Oxygen Care Supply', 'compareoxygen'); ?></span>
+                    <?php else : ?>
+                        <?php compareoxygen_device_illustration('standard', $verified > 14 ? 'navy' : 'teal'); ?>
+                        <span class="review-media__note"><?php esc_html_e('Technical illustration · not a product photo', 'compareoxygen'); ?></span>
+                    <?php endif; ?>
                 </div>
 
                 <div class="review-head">
@@ -133,6 +139,8 @@ while (have_posts()) :
                     </header>
                     <?php get_template_part('template-parts/spec', 'table', ['model_id' => $model_id]); ?>
                 </section>
+
+                <?php compareoxygen_buy_box($model_id); ?>
 
                 <section class="section--tight" id="verdict">
                     <?php

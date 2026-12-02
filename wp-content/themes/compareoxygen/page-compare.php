@@ -111,6 +111,8 @@ $faqs = [
         </section>
     <?php endif; ?>
 
+    <?php compareoxygen_pick_band(); ?>
+
     <section class="section section--white">
         <div class="container">
             <div class="section-head">

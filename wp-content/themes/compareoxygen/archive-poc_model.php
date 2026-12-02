@@ -38,6 +38,8 @@ foreach (coc_models() as $model) {
         <?php compareoxygen_disclosure(); ?>
     </div>
 
+    <?php compareoxygen_pick_band(); ?>
+
     <section class="section section--tight">
         <div class="container">
             <?php if (!is_wp_error($brands) && $brands) : ?>

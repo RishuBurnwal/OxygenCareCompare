@@ -9,6 +9,7 @@ if (!defined('ABSPATH')) { exit; }
 define('COMPAREOXYGEN_VERSION', '1.0.0');
 
 require_once get_template_directory() . '/inc/site-settings.php';
+require_once get_template_directory() . '/inc/store-links.php';
 
 function compareoxygen_theme_setup(): void {
     load_theme_textdomain('compareoxygen', get_template_directory() . '/languages');
@@ -358,6 +359,7 @@ function compareoxygen_product_card(int $model_id, array $args = []): void {
     $award = coc_award_label($model_id);
     $verified = coc_verified_count($model_id);
     $compare_target = coc_compare_tool_url();
+    $photo = coc_product_image_url($model_id);
     ?>
     <article class="product-card">
         <div class="product-card__media">
@@ -366,10 +368,14 @@ function compareoxygen_product_card(int $model_id, array $args = []): void {
             <?php endif; ?>
             <a class="product-card__media-link" href="<?php echo esc_url(get_permalink($model_id)); ?>" tabindex="-1" aria-hidden="true">
                 <span class="product-card__stage">
-                    <?php compareoxygen_device_illustration('standard', $verified > 14 ? 'navy' : 'teal', 'product-card__art'); ?>
+                    <?php if ($photo) : ?>
+                        <img class="product-card__photo" src="<?php echo esc_url($photo); ?>" alt="<?php echo esc_attr(get_the_title($model_id)); ?>" loading="lazy" decoding="async">
+                    <?php else : ?>
+                        <?php compareoxygen_device_illustration('standard', $verified > 14 ? 'navy' : 'teal', 'product-card__art'); ?>
+                    <?php endif; ?>
                 </span>
             </a>
-            <p class="illustration-note"><?php esc_html_e('Technical illustration', 'compareoxygen'); ?></p>
+            <p class="illustration-note"><?php echo $photo ? esc_html__('Product photo · Oxygen Care Supply', 'compareoxygen') : esc_html__('Technical illustration', 'compareoxygen'); ?></p>
         </div>
         <div class="product-card__body">
             <p class="product-card__brand"><?php echo esc_html($brand); ?><?php if ($device_type) : ?><span class="muted"> · <?php echo esc_html($device_type); ?></span><?php endif; ?></p>

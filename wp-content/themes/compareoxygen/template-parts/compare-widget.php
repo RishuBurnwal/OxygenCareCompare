@@ -81,5 +81,9 @@ foreach ($models as $model) {
 
     <p class="compare-error" data-compare-error></p>
 
+    <?php if (!$compact && count($model_data) > 1) : ?>
+        <p class="compare-widget__count muted small"><?php printf(esc_html(_n('%s model available — the list scrolls if it runs past the box.', '%s models available — the list scrolls if it runs past the box.', count($model_data), 'compareoxygen')), esc_html(number_format_i18n(count($model_data)))); ?></p>
+    <?php endif; ?>
+
     <script type="application/json" id="coc-model-data"><?php echo wp_json_encode($model_data, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
 </div>
