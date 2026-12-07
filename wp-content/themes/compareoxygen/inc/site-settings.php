@@ -49,9 +49,9 @@ function coc_default_settings(): array {
         'awards_title'      => __('Best overall, best lightweight, best for travel', 'compareoxygen'),
         'awards_intro'      => __('Awards are assigned by our editors after reviewing the verified record. They are never generated automatically from a formula or a commission rate.', 'compareoxygen'),
 
-        'steps_eyebrow'     => __('How we compare', 'compareoxygen'),
-        'steps_title'       => __('Three steps: pick two models, read the differences, check the source', 'compareoxygen'),
-        'steps_intro'       => __('The tool is deliberately plain: choose, read, verify. No hidden ranking, no invented scores.', 'compareoxygen'),
+        'steps_eyebrow'     => __('Method', 'compareoxygen'),
+        'steps_title'       => __('How we compare', 'compareoxygen'),
+        'steps_intro'       => __('Every figure here comes from a manufacturer product page, specification sheet, or user manual. We record the date we checked it, keep the condition the manufacturer states (for example, “at setting 1”), and leave a cell marked “Not confirmed” rather than filling it in.', 'compareoxygen'),
         'step1_title'       => __('Pick two models', 'compareoxygen'),
         'step1_body'        => __('Search by brand or model. Both columns get the same fields, and the tool will not compare a model with itself.', 'compareoxygen'),
         'step2_title'       => __('Read the differences', 'compareoxygen'),
