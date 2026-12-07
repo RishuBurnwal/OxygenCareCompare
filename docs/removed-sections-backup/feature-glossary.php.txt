@@ -1,0 +1,41 @@
+    <section class="section section--white">
+        <div class="container">
+            <div class="section-head">
+                <p class="eyebrow"><?php echo esc_html(coc_opt('features_eyebrow')); ?></p>
+                <h2 class="section-title"><?php echo esc_html(coc_opt('features_title')); ?></h2>
+                <p class="section-intro"><?php echo esc_html(coc_opt('features_intro')); ?></p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-cell">
+                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('layers'); ?></span>
+                    <h3><?php esc_html_e('Pulse dose and continuous flow', 'compareoxygen'); ?></h3>
+                    <p><?php esc_html_e('Pulse-dose devices release oxygen as you breathe; continuous-flow devices release a steady stream. They are not interchangeable on a prescription.', 'compareoxygen'); ?></p>
+                </article>
+                <article class="feature-cell">
+                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('battery'); ?></span>
+                    <h3><?php esc_html_e('Battery life at setting one', 'compareoxygen'); ?></h3>
+                    <p><?php esc_html_e('Published runtimes usually describe the lowest setting. A 13-hour claim will not hold at the highest setting, so compare equal settings.', 'compareoxygen'); ?></p>
+                </article>
+                <article class="feature-cell">
+                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('weight'); ?></span>
+                    <h3><?php esc_html_e('Weight with the battery fitted', 'compareoxygen'); ?></h3>
+                    <p><?php esc_html_e('We list weight with the battery configuration the manufacturer states. Extended batteries add weight and change the carrying experience.', 'compareoxygen'); ?></p>
+                </article>
+                <article class="feature-cell">
+                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('volume'); ?></span>
+                    <h3><?php esc_html_e('Noise in decibels (dBA)', 'compareoxygen'); ?></h3>
+                    <p><?php esc_html_e('Decibel figures are usually measured at a specific setting. Without that setting, a number is hard to compare fairly — we include the context when published.', 'compareoxygen'); ?></p>
+                </article>
+                <article class="feature-cell">
+                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('plane'); ?></span>
+                    <h3><?php esc_html_e('FAA acceptance for air travel', 'compareoxygen'); ?></h3>
+                    <p><?php esc_html_e('A manufacturer statement of FAA compliance is a starting point. Airline approval, battery limits, and documentation remain separate checks before you fly.', 'compareoxygen'); ?></p>
+                </article>
+                <article class="feature-cell">
+                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('shield'); ?></span>
+                    <h3><?php esc_html_e('Warranty and sieve beds', 'compareoxygen'); ?></h3>
+                    <p><?php esc_html_e('A device warranty may or may not include sieve beds, which are a wear item. We record exactly what the manufacturer covers when it is documented.', 'compareoxygen'); ?></p>
+                </article>
+            </div>
+        </div>
+    </section>

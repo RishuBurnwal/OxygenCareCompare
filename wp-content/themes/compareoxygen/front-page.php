@@ -8,12 +8,12 @@
 get_header();
 
 $models = coc_models(['numberposts' => 6]);
-$hero_model = $models[0] ?? null;
+$all_models = coc_models(['numberposts' => -1]);
+$hero_model = $models[0] ?? $all_models[0] ?? null;
 $awards = coc_awards();
-$use_cases = get_terms(['taxonomy' => 'poc_use_case', 'hide_empty' => true]);
 $guides = get_posts(['post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 3]);
 $total_facts = 0;
-foreach ($models as $model_item) { $total_facts += coc_verified_count($model_item->ID); }
+foreach ($all_models as $model_item) { $total_facts += coc_verified_count($model_item->ID); }
 $brand_count = wp_count_terms(['taxonomy' => 'poc_brand', 'hide_empty' => true]);
 $brand_count = is_wp_error($brand_count) ? 0 : (int) $brand_count;
 
@@ -49,12 +49,19 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
                         <span class="badge badge--success"><?php echo compareoxygen_icon('check'); ?><?php esc_html_e('Source checked', 'compareoxygen'); ?></span>
                     </div>
                     <div class="hero-card__stage">
-                        <?php compareoxygen_device_illustration('compact', 'teal'); ?>
+                        <?php
+                        $hero_photo = $hero_model ? coc_product_image_url($hero_model->ID) : '';
+                        if ($hero_photo) :
+                            ?>
+                            <img class="hero-card__photo" src="<?php echo esc_url($hero_photo); ?>" alt="<?php echo esc_attr($hero_model ? get_the_title($hero_model) : __('Portable oxygen concentrator', 'compareoxygen')); ?>" loading="eager" decoding="async">
+                        <?php else : ?>
+                            <?php compareoxygen_device_illustration('compact', 'teal'); ?>
+                        <?php endif; ?>
                     </div>
                     <p class="hero-card__caption">
                         <span>
-                            <strong><?php echo $hero_model ? esc_html(get_the_title($hero_model)) : esc_html__('Portable concentrator', 'compareoxygen'); ?></strong>
-                            <?php esc_html_e('Generic technical illustration — not a manufacturer photograph', 'compareoxygen'); ?>
+                            <strong><?php echo $hero_model ? esc_html(get_the_title($hero_model)) : esc_html__('Portable oxygen concentrator', 'compareoxygen'); ?></strong>
+                            <?php echo $hero_photo ? esc_html__('Product photo · Oxygen Care Supply', 'compareoxygen') : esc_html__('Generic technical illustration — not a manufacturer photograph', 'compareoxygen'); ?>
                         </span>
                         <?php if ($hero_model) : ?>
                             <a class="link-arrow" href="<?php echo esc_url(get_permalink($hero_model)); ?>"><?php esc_html_e('View record', 'compareoxygen'); ?><?php echo compareoxygen_icon('arrow-right'); ?></a>
@@ -83,6 +90,12 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
         </div>
     </section>
 
+    <div class="container">
+        <div class="notice notice--prescription" role="note">
+            <p><strong><?php esc_html_e('A U.S. prescription is required', 'compareoxygen'); ?></strong> <?php esc_html_e('to buy a portable oxygen concentrator. The right device and setting depend on your prescription, not on a website comparison. Talk with your clinician before you buy. Oxygen Care Supply verifies a prescription before it ships a concentrator.', 'compareoxygen'); ?></p>
+        </div>
+    </div>
+
     <section class="trust-strip" aria-label="<?php esc_attr_e('Research standards', 'compareoxygen'); ?>">
         <div class="container trust-strip__inner">
             <span class="trust-strip__item"><?php echo compareoxygen_icon('check'); ?><strong><?php echo esc_html(coc_opt('trust_1')); ?></strong></span>
@@ -92,9 +105,11 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
         </div>
     </section>
 
+    <?php get_template_part('template-parts/finder'); ?>
+
     <div class="compare-band">
         <div class="container">
-            <?php get_template_part('template-parts/compare', 'widget', ['models' => $models, 'compact' => true]); ?>
+            <?php get_template_part('template-parts/compare', 'widget', ['models' => $all_models, 'compact' => true]); ?>
         </div>
     </div>
 
@@ -122,34 +137,6 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
             <?php endif; ?>
         </div>
     </section>
-
-    <?php if (!empty($use_cases) && !is_wp_error($use_cases)) : ?>
-        <section class="section section--white">
-            <div class="container">
-                <div class="section-head">
-                    <p class="eyebrow"><?php echo esc_html(coc_opt('cases_eyebrow')); ?></p>
-                    <h2 class="section-title"><?php echo esc_html(coc_opt('cases_title')); ?></h2>
-                    <p class="section-intro"><?php echo esc_html(coc_opt('cases_intro')); ?></p>
-                </div>
-                <div class="use-case-grid">
-                    <?php
-                    $case_icons = ['travel' => 'plane', 'daily-use' => 'route', 'lightweight' => 'weight', 'backup' => 'battery'];
-                    foreach ($use_cases as $term) :
-                        $icon = $case_icons[$term->slug] ?? 'route';
-                        ?>
-                        <a class="use-case" href="<?php echo esc_url(get_term_link($term)); ?>">
-                            <span class="use-case__icon"><?php echo compareoxygen_icon($icon); ?></span>
-                            <span>
-                                <h3><?php echo esc_html($term->name); ?></h3>
-                                <p><?php echo esc_html($term->description ?: __('Compare models documented for this context.', 'compareoxygen')); ?></p>
-                            </span>
-                            <span class="use-case__arrow"><?php echo compareoxygen_icon('arrow-up-right'); ?></span>
-                        </a>
-                    <?php endforeach; ?>
-                </div>
-            </div>
-        </section>
-    <?php endif; ?>
 
     <?php if ($awards) : ?>
         <section class="section section--mint" id="awards">
@@ -208,64 +195,6 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
         </div>
     </section>
 
-    <section class="section section--white">
-        <div class="container">
-            <div class="section-head">
-                <p class="eyebrow"><?php echo esc_html(coc_opt('features_eyebrow')); ?></p>
-                <h2 class="section-title"><?php echo esc_html(coc_opt('features_title')); ?></h2>
-                <p class="section-intro"><?php echo esc_html(coc_opt('features_intro')); ?></p>
-            </div>
-            <div class="feature-grid">
-                <article class="feature-cell">
-                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('layers'); ?></span>
-                    <h3><?php esc_html_e('Pulse dose and continuous flow', 'compareoxygen'); ?></h3>
-                    <p><?php esc_html_e('Pulse-dose devices release oxygen as you breathe; continuous-flow devices release a steady stream. They are not interchangeable on a prescription.', 'compareoxygen'); ?></p>
-                </article>
-                <article class="feature-cell">
-                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('battery'); ?></span>
-                    <h3><?php esc_html_e('Battery life at setting one', 'compareoxygen'); ?></h3>
-                    <p><?php esc_html_e('Published runtimes usually describe the lowest setting. A 13-hour claim will not hold at the highest setting, so compare equal settings.', 'compareoxygen'); ?></p>
-                </article>
-                <article class="feature-cell">
-                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('weight'); ?></span>
-                    <h3><?php esc_html_e('Weight with the battery fitted', 'compareoxygen'); ?></h3>
-                    <p><?php esc_html_e('We list weight with the battery configuration the manufacturer states. Extended batteries add weight and change the carrying experience.', 'compareoxygen'); ?></p>
-                </article>
-                <article class="feature-cell">
-                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('volume'); ?></span>
-                    <h3><?php esc_html_e('Noise in decibels (dBA)', 'compareoxygen'); ?></h3>
-                    <p><?php esc_html_e('Decibel figures are usually measured at a specific setting. Without that setting, a number is hard to compare fairly — we include the context when published.', 'compareoxygen'); ?></p>
-                </article>
-                <article class="feature-cell">
-                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('plane'); ?></span>
-                    <h3><?php esc_html_e('FAA acceptance for air travel', 'compareoxygen'); ?></h3>
-                    <p><?php esc_html_e('A manufacturer statement of FAA compliance is a starting point. Airline approval, battery limits, and documentation remain separate checks before you fly.', 'compareoxygen'); ?></p>
-                </article>
-                <article class="feature-cell">
-                    <span class="feature-cell__icon"><?php echo compareoxygen_icon('shield'); ?></span>
-                    <h3><?php esc_html_e('Warranty and sieve beds', 'compareoxygen'); ?></h3>
-                    <p><?php esc_html_e('A device warranty may or may not include sieve beds, which are a wear item. We record exactly what the manufacturer covers when it is documented.', 'compareoxygen'); ?></p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="section">
-        <div class="container">
-            <div class="section-head">
-                <p class="eyebrow"><?php echo esc_html(coc_opt('reviews_eyebrow')); ?></p>
-                <h2 class="section-title"><?php echo esc_html(coc_opt('reviews_title')); ?></h2>
-            </div>
-            <?php if ($models) : ?>
-                <div class="review-list">
-                    <?php foreach (array_slice($models, 0, 4) as $model) : ?>
-                        <?php compareoxygen_review_row($model->ID); ?>
-                    <?php endforeach; ?>
-                </div>
-            <?php endif; ?>
-        </div>
-    </section>
-
     <?php if ($guides) : ?>
         <section class="section section--white">
             <div class="container">
@@ -313,7 +242,7 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
                     </div>
                 </div>
                 <div class="trust-panel__stats">
-                    <div class="stat-card"><strong class="num"><?php echo esc_html(number_format_i18n(count($models))); ?></strong><span><?php esc_html_e('published model records', 'compareoxygen'); ?></span></div>
+                    <div class="stat-card"><strong class="num"><?php echo esc_html(number_format_i18n(count($all_models))); ?></strong><span><?php esc_html_e('published model records', 'compareoxygen'); ?></span></div>
                     <div class="stat-card"><strong class="num"><?php echo esc_html(number_format_i18n($total_facts)); ?></strong><span><?php esc_html_e('source-verified facts', 'compareoxygen'); ?></span></div>
                     <div class="stat-card"><strong class="num"><?php echo esc_html(number_format_i18n($brand_count)); ?></strong><span><?php esc_html_e('brands documented', 'compareoxygen'); ?></span></div>
                     <div class="stat-card"><strong class="num">0</strong><span><?php esc_html_e('paid ranking positions', 'compareoxygen'); ?></span></div>

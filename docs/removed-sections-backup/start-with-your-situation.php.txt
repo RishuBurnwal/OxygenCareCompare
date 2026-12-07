@@ -1,0 +1,27 @@
+    <?php if (!empty($use_cases) && !is_wp_error($use_cases)) : ?>
+        <section class="section section--white">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow"><?php echo esc_html(coc_opt('cases_eyebrow')); ?></p>
+                    <h2 class="section-title"><?php echo esc_html(coc_opt('cases_title')); ?></h2>
+                    <p class="section-intro"><?php echo esc_html(coc_opt('cases_intro')); ?></p>
+                </div>
+                <div class="use-case-grid">
+                    <?php
+                    $case_icons = ['travel' => 'plane', 'daily-use' => 'route', 'lightweight' => 'weight', 'backup' => 'battery'];
+                    foreach ($use_cases as $term) :
+                        $icon = $case_icons[$term->slug] ?? 'route';
+                        ?>
+                        <a class="use-case" href="<?php echo esc_url(get_term_link($term)); ?>">
+                            <span class="use-case__icon"><?php echo compareoxygen_icon($icon); ?></span>
+                            <span>
+                                <h3><?php echo esc_html($term->name); ?></h3>
+                                <p><?php echo esc_html($term->description ?: __('Compare models documented for this context.', 'compareoxygen')); ?></p>
+                            </span>
+                            <span class="use-case__arrow"><?php echo compareoxygen_icon('arrow-up-right'); ?></span>
+                        </a>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+        </section>
+    <?php endif; ?>

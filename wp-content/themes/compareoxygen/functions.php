@@ -10,6 +10,7 @@ define('COMPAREOXYGEN_VERSION', '1.0.0');
 
 require_once get_template_directory() . '/inc/site-settings.php';
 require_once get_template_directory() . '/inc/store-links.php';
+require_once get_template_directory() . '/inc/finder.php';
 
 function compareoxygen_theme_setup(): void {
     load_theme_textdomain('compareoxygen', get_template_directory() . '/languages');

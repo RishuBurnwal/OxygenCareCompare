@@ -1,0 +1,15 @@
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <p class="eyebrow"><?php echo esc_html(coc_opt('reviews_eyebrow')); ?></p>
+                <h2 class="section-title"><?php echo esc_html(coc_opt('reviews_title')); ?></h2>
+            </div>
+            <?php if ($models) : ?>
+                <div class="review-list">
+                    <?php foreach (array_slice($models, 0, 4) as $model) : ?>
+                        <?php compareoxygen_review_row($model->ID); ?>
+                    <?php endforeach; ?>
+                </div>
+            <?php endif; ?>
+        </div>
+    </section>

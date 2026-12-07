@@ -2383,3 +2383,38 @@ body.compare-bar-on .compare-table tr.compare-group { scroll-margin-top: calc(va
   object-fit: contain;
   display: block;
 }
+
+
+/* ---------------------------------------------------------------
+ * Prescription note, hero photo, starting shortlist
+ * ------------------------------------------------------------- */
+.notice--prescription { margin-top: 1.5rem; background: var(--white); border-left-color: var(--navy); }
+.notice--prescription strong { color: var(--navy); }
+
+.hero-card__stage { overflow: hidden; }
+.hero-card__photo { width: 100%; height: 100%; object-fit: contain; display: block; mix-blend-mode: multiply; }
+
+.finder__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.finder__question { margin: 0; padding: 1.1rem 1.15rem; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); }
+.finder__question legend { padding: 0 0.3rem; font-size: 0.985rem; font-weight: 700; line-height: 1.35; color: var(--navy); }
+.finder__option { display: flex; gap: 0.6rem; align-items: flex-start; padding: 0.5rem 0.4rem; border-radius: 10px; cursor: pointer; font-size: 0.965rem; }
+.finder__option:hover { background: var(--mint); }
+.finder__option input { margin-top: 0.25rem; accent-color: var(--navy); }
+.finder__option input:checked + span { font-weight: 650; }
+.finder__noscript { margin-top: 1rem; }
+
+.finder-result { margin-top: 1.75rem; padding: 1.6rem 1.75rem; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
+.finder-result[hidden] { display: none; }
+.finder-result h3 { margin: 0.15rem 0 0.55rem; font-size: clamp(1.4rem, 2.4vw, 1.85rem); }
+.finder-result p { margin: 0; }
+.finder-result__list { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 0.65rem; }
+.finder-result__list li { display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1rem; padding: 0.75rem 0.9rem; background: var(--mint); border: 1px solid var(--mint-strong); border-radius: var(--radius-sm); }
+.finder-result__name { font-weight: 700; color: var(--navy); }
+.finder-result__facts { grid-column: 1; font-size: 0.9rem; color: var(--slate); }
+.finder-result__link { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-weight: 650; white-space: nowrap; }
+.finder-result__note { margin: 1rem 0 0; font-size: 0.88rem; color: var(--slate); }
+#quiz-actions { margin-top: 1rem; }
+
+@media (max-width: 920px) {
+  .finder__grid { grid-template-columns: 1fr; }
+}

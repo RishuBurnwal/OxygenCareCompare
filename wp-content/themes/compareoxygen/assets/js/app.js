@@ -306,6 +306,13 @@
         highlight(options.indexOf(option));
       });
 
+      // Close the open list when the reader clicks anywhere outside this field.
+      document.addEventListener('pointerdown', function (event) {
+        if (combo.listbox.hidden) return;
+        if (combo.root.contains(event.target)) return;
+        close();
+      });
+
       document.addEventListener('coc:combo-selected', function (event) {
         if (!combos.length) return;
         var source = event.detail.combo;
@@ -703,4 +710,119 @@
       card.style.transform = 'rotateY(0deg) rotateX(0deg)';
     });
   }
+
+  /* ---------------------------------------------------------------
+   * "Find a starting shortlist" quiz
+   * ------------------------------------------------------------- */
+  (function () {
+    var quiz = document.getElementById('finder-quiz');
+    var dataNode = document.getElementById('coc-finder-data');
+    var result = document.getElementById('quiz-result');
+    if (!quiz || !dataNode || !result) return;
+
+    var models = [];
+    try { models = JSON.parse(dataNode.textContent || '[]'); } catch (e) { models = []; }
+    if (models.length < 3) return;
+
+    var title = document.getElementById('quiz-title');
+    var body = document.getElementById('quiz-body');
+    var list = document.getElementById('quiz-list');
+    var actions = document.getElementById('quiz-actions');
+
+    function answer(name) {
+      var input = quiz.querySelector('input[name="' + name + '"]:checked');
+      return input ? input.value : '';
+    }
+
+    function score(model, answers) {
+      var value = 0;
+
+      if (answers.flow === 'high') {
+        if (model.settings_max === null) return -1000;
+        if (model.settings_max >= 6) value += 40;
+        else if (model.settings_max >= 5) value += 18;
+        else value -= 120;
+      } else if (answers.flow === 'low' && model.settings_max !== null && model.settings_max >= 4) {
+        value += 8;
+      }
+
+      if (answers.travel === 'yes') value += model.faa ? 50 : -45;
+      else if (answers.travel === 'sometimes') value += model.faa ? 22 : -8;
+
+      if (answers.activity === 'home') {
+        value += model.weight_lb ? Math.max(0, 42 - model.weight_lb * 6) : -10;
+        value += model.battery_hours ? Math.min(12, model.battery_hours) : 0;
+      } else if (answers.activity === 'long') {
+        value += model.battery_hours ? Math.min(55, model.battery_hours * 3.2) : -25;
+        value += model.weight_lb ? Math.max(0, 14 - model.weight_lb) : 0;
+      } else {
+        value += model.battery_hours ? Math.min(24, model.battery_hours * 1.6) : 0;
+        value += model.weight_lb ? Math.max(0, 20 - model.weight_lb * 2) : 0;
+      }
+
+      return value;
+    }
+
+    function facts(model) {
+      var parts = [];
+      if (model.settings) parts.push(model.settings + ' settings');
+      if (model.weight) parts.push(model.weight);
+      if (model.battery) parts.push(model.battery);
+      return parts.join(' · ');
+    }
+
+    function link(href, text, className) {
+      var element = document.createElement('a');
+      element.href = href;
+      element.textContent = text;
+      if (className) element.className = className;
+      return element;
+    }
+
+    function render() {
+      var answers = { activity: answer('activity'), travel: answer('travel'), flow: answer('flow') };
+      if (!answers.activity || !answers.travel || !answers.flow) {
+        result.hidden = true;
+        return;
+      }
+
+      var ranked = models.slice().sort(function (a, b) {
+        return score(b, answers) - score(a, answers);
+      });
+      var pick = ranked[0];
+      if (!pick) { result.hidden = true; return; }
+
+      title.textContent = 'Start with the ' + pick.name;
+      body.textContent = 'Based on your answers, its published record shows ' + facts(pick) +
+        '. That is a specification match, not a clinical recommendation — confirm the setting on your prescription with your clinician.';
+
+      list.innerHTML = '';
+      ranked.slice(1, 3).forEach(function (model) {
+        var item = document.createElement('li');
+        var heading = document.createElement('span');
+        heading.className = 'finder-result__name';
+        heading.textContent = model.name;
+        var detail = document.createElement('span');
+        detail.className = 'finder-result__facts';
+        detail.textContent = facts(model);
+        item.appendChild(heading);
+        item.appendChild(detail);
+        item.appendChild(link(model.url, 'Read the record', 'finder-result__link'));
+        list.appendChild(item);
+      });
+
+      actions.innerHTML = '';
+      var primaryUrl = pick.buy || pick.url;
+      var primaryLabel = pick.buy ? 'Check the live price' : 'Read the ' + pick.name + ' record';
+      actions.appendChild(link(primaryUrl, primaryLabel, 'btn btn--primary'));
+      actions.appendChild(link(pick.compare, 'Compare it with another model', 'btn btn--secondary'));
+
+      result.hidden = false;
+    }
+
+    quiz.addEventListener('change', render);
+    quiz.addEventListener('input', render);
+    render();
+  })();
+
 })();
