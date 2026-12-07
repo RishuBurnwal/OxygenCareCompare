@@ -48,16 +48,16 @@ $questions = [
 
         <form class="finder" id="finder-quiz" novalidate>
             <div class="finder__grid">
-                <?php foreach ($questions as $question) : ?>
-                    <fieldset class="finder__question">
-                        <legend><?php echo esc_html($question['legend']); ?></legend>
+                <?php foreach ($questions as $question) : $legend_id = 'finder-' . $question['name']; ?>
+                    <div class="finder__question" role="group" aria-labelledby="<?php echo esc_attr($legend_id); ?>">
+                        <p class="finder__legend" id="<?php echo esc_attr($legend_id); ?>"><?php echo esc_html($question['legend']); ?></p>
                         <?php foreach ($question['options'] as $option) : ?>
                             <label class="finder__option">
                                 <input type="radio" name="<?php echo esc_attr($question['name']); ?>" value="<?php echo esc_attr($option[0]); ?>">
                                 <span><?php echo esc_html($option[1]); ?></span>
                             </label>
                         <?php endforeach; ?>
-                    </fieldset>
+                    </div>
                 <?php endforeach; ?>
             </div>
 
