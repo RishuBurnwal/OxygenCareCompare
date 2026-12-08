@@ -2423,3 +2423,8 @@ body.compare-bar-on .compare-table tr.compare-group { scroll-margin-top: calc(va
   .finder-result__list li { grid-template-columns: 1fr; }
   .finder-result__link { grid-column: 1; grid-row: auto; justify-self: start; }
 }
+
+.brand-logo { display: block; width: auto; max-width: 170px; max-height: 44px; object-fit: contain; }
+.brand-logo--sm { max-width: 120px; max-height: 30px; }
+.brand-logo--lg { max-width: 210px; max-height: 56px; }
+.brand-card .brand-logo { max-width: 190px; max-height: 48px; }

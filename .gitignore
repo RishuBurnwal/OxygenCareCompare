@@ -17,3 +17,6 @@ project-audit/
 # local artifacts
 *.docx
 *.log
+ 
+# research downloads (assets that ship are copied into the theme) 
+research/ 

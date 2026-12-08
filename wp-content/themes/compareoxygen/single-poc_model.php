@@ -52,7 +52,7 @@ while (have_posts()) :
                     <?php endif; ?>
                     <?php if ($photo) : ?>
                         <img class="review-media__photo" src="<?php echo esc_url($photo); ?>" alt="<?php echo esc_attr(get_the_title()); ?>" loading="eager" decoding="async">
-                        <span class="review-media__note"><?php esc_html_e('Product photo · Oxygen Care Supply', 'compareoxygen'); ?></span>
+                        <span class="review-media__note"><?php echo esc_html(coc_photo_credit($model_id)); ?></span>
                     <?php else : ?>
                         <?php compareoxygen_device_illustration('standard', $verified > 14 ? 'navy' : 'teal'); ?>
                         <span class="review-media__note"><?php esc_html_e('Technical illustration · not a product photo', 'compareoxygen'); ?></span>

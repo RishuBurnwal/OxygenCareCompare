@@ -6,6 +6,8 @@
  */
 if (!defined('ABSPATH')) { exit; }
 
+require_once get_template_directory() . '/inc/product-media.php';
+
 /**
  * Models stocked by Oxygen Care Supply, keyed by the review title.
  *
@@ -56,11 +58,26 @@ function coc_product_photos(): array {
 /** Absolute URL of a product photo, or an empty string when we have none. */
 function coc_product_image_url(int $model_id): string {
     if (!$model_id) { return ''; }
+    $manufacturer = coc_manufacturer_photo_url($model_id);
+    if ($manufacturer !== '') { return $manufacturer; }
     $file = coc_product_photos()[get_the_title($model_id)] ?? '';
     if ($file === '') { return ''; }
     $path = get_template_directory() . '/assets/img/products/' . $file;
     if (!file_exists($path)) { return ''; }
     return get_template_directory_uri() . '/assets/img/products/' . $file;
+}
+
+/** Photo credit for a review: the manufacturer when the image is theirs. */
+function coc_photo_credit(int $model_id): string {
+    if (coc_manufacturer_photo_url($model_id) !== '') {
+        $brand = coc_brand_of($model_id);
+        /* translators: %s: manufacturer name shown on the product photo credit. */
+        return sprintf(__('%s product photo', 'compareoxygen'), $brand ?: __('Manufacturer', 'compareoxygen'));
+    }
+    if (coc_product_image_url($model_id) !== '') {
+        return __('Product photo · Oxygen Care Supply', 'compareoxygen');
+    }
+    return '';
 }
 
 /** Store product URL for a review, or an empty string when we do not carry it. */

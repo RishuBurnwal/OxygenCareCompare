@@ -64,7 +64,8 @@ function coc_finder_models(): array {
             'faa' => stripos(coc_spec_display($post->ID, 'faa_compliant'), 'yes') === 0,
             'url' => get_permalink($post),
             'compare' => add_query_arg(['first' => $post->ID], coc_compare_tool_url()),
-            'buy' => coc_store_url($post->ID),
+            'carried' => coc_is_carried($post->ID),
+            'buy' => coc_store_url($post->ID) ?: coc_amazon_url($post->ID),
         ];
     }
     return $models;

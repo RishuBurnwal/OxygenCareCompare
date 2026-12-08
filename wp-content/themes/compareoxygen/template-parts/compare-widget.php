@@ -6,6 +6,22 @@
  */
 
 $models = $args['models'] ?? coc_models();
+
+/* Group the list by brand: brand alphabetically first, then the models of
+ * that brand alphabetically (natural order). Empty brands sort last so they
+ * read as "Other" at the bottom of the list. Display order only — IDs and
+ * links are untouched. */
+$models = array_values(array_filter((array) $models, static function ($model) {
+    return $model instanceof WP_Post;
+}));
+usort($models, static function (WP_Post $a, WP_Post $b): int {
+    $brand_a = (string) coc_brand_of($a->ID);
+    $brand_b = (string) coc_brand_of($b->ID);
+    $brand_cmp = strnatcasecmp($brand_a === '' ? "\u{FFFF}" : $brand_a, $brand_b === '' ? "\u{FFFF}" : $brand_b);
+    if ($brand_cmp !== 0) { return $brand_cmp; }
+    return strnatcasecmp(get_the_title($a), get_the_title($b));
+});
+
 $first = absint($args['first'] ?? 0);
 $second = absint($args['second'] ?? 0);
 $compact = !empty($args['compact']);

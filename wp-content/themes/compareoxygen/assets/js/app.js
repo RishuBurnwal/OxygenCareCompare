@@ -771,11 +771,15 @@
       return parts.join(' · ');
     }
 
-    function link(href, text, className) {
+    function link(href, text, className, external) {
       var element = document.createElement('a');
       element.href = href;
       element.textContent = text;
       if (className) element.className = className;
+      if (external) {
+        element.target = '_blank';
+        element.rel = 'sponsored nofollow noopener';
+      }
       return element;
     }
 
@@ -813,8 +817,8 @@
 
       actions.innerHTML = '';
       var primaryUrl = pick.buy || pick.url;
-      var primaryLabel = pick.buy ? 'Check the live price' : 'Read the ' + pick.name + ' record';
-      actions.appendChild(link(primaryUrl, primaryLabel, 'btn btn--primary'));
+      var primaryLabel = pick.carried ? 'Check the live price' : 'Find it on Amazon';
+      actions.appendChild(link(primaryUrl, primaryLabel, 'btn btn--primary', !pick.carried));
       actions.appendChild(link(pick.compare, 'Compare it with another model', 'btn btn--secondary'));
 
       result.hidden = false;

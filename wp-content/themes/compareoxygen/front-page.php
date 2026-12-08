@@ -61,7 +61,7 @@ for ($faq_index = 1; $faq_index <= 5; $faq_index++) {
                     <p class="hero-card__caption">
                         <span>
                             <strong><?php echo $hero_model ? esc_html(get_the_title($hero_model)) : esc_html__('Portable oxygen concentrator', 'compareoxygen'); ?></strong>
-                            <?php echo $hero_photo ? esc_html__('Product photo · Oxygen Care Supply', 'compareoxygen') : esc_html__('Generic technical illustration — not a manufacturer photograph', 'compareoxygen'); ?>
+                            <?php echo $hero_photo ? esc_html(coc_photo_credit($hero_model->ID)) : esc_html__('Generic technical illustration — not a manufacturer photograph', 'compareoxygen'); ?>
                         </span>
                         <?php if ($hero_model) : ?>
                             <a class="link-arrow" href="<?php echo esc_url(get_permalink($hero_model)); ?>"><?php esc_html_e('View record', 'compareoxygen'); ?><?php echo compareoxygen_icon('arrow-right'); ?></a>

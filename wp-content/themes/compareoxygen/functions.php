@@ -11,6 +11,7 @@ define('COMPAREOXYGEN_VERSION', '1.0.0');
 require_once get_template_directory() . '/inc/site-settings.php';
 require_once get_template_directory() . '/inc/store-links.php';
 require_once get_template_directory() . '/inc/finder.php';
+require_once get_template_directory() . '/inc/brand-media.php';
 
 function compareoxygen_theme_setup(): void {
     load_theme_textdomain('compareoxygen', get_template_directory() . '/languages');
@@ -376,7 +377,7 @@ function compareoxygen_product_card(int $model_id, array $args = []): void {
                     <?php endif; ?>
                 </span>
             </a>
-            <p class="illustration-note"><?php echo $photo ? esc_html__('Product photo · Oxygen Care Supply', 'compareoxygen') : esc_html__('Technical illustration', 'compareoxygen'); ?></p>
+            <p class="illustration-note"><?php echo $photo ? esc_html(coc_photo_credit($model_id)) : esc_html__('Technical illustration', 'compareoxygen'); ?></p>
         </div>
         <div class="product-card__body">
             <p class="product-card__brand"><?php echo esc_html($brand); ?><?php if ($device_type) : ?><span class="muted"> · <?php echo esc_html($device_type); ?></span><?php endif; ?></p>
@@ -427,8 +428,19 @@ function compareoxygen_review_row(int $model_id): void {
     <?php
 }
 
-/** Brand monogram tile (no third-party logo files supplied). */
+/** Brand tile: the manufacturer's own logo when we ship one, else the initials monogram. */
 function compareoxygen_brand_mark(string $name, string $size = 'md'): void {
+    $logo = coc_brand_logo_url($name);
+    if ($logo !== '') {
+        printf(
+            '<img class="brand-logo brand-logo--%s" src="%s" alt="%s" loading="lazy" decoding="async">',
+            esc_attr($size),
+            esc_url($logo),
+            esc_attr(sprintf(__('%s logo', 'compareoxygen'), $name))
+        );
+        return;
+    }
+
     $initials = '';
     foreach (preg_split('/\s+/', trim($name)) as $word) {
         if ($word !== '') { $initials .= strtoupper(substr($word, 0, 1)); }
